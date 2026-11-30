@@ -1,0 +1,529 @@
+[
+  {
+    "id": 39,
+    "date": "2027-01-01",
+    "needsReview": true,
+    "categoryA": { "label": "Olympic sports", "emoji": "🏅" },
+    "categoryB": { "label": "Fictional sports", "emoji": "🧹" },
+    "shortTitle": "Olympic vs Fictional Sports",
+    "packages": [
+      { "name": "Podracing", "answer": "B", "reveal": "Anakin's death-defying hobby in Star Wars: The Phantom Menace." },
+      { "name": "Water polo", "answer": "A", "reveal": "Basically handball in a swimming pool. A long-time Olympic sport." },
+      { "name": "Darts", "answer": "NEITHER", "reveal": "A real sport that fills pubs and arenas — but it's never been in the Olympics." },
+      { "name": "Calvinball", "answer": "B", "reveal": "From Calvin and Hobbes. The one rule: you can't play it the same way twice." },
+      { "name": "Canoe slalom", "answer": "A", "reveal": "Paddling a whitewater course through hanging gates. Real, and Olympic." },
+      { "name": "Quidditch", "answer": "B", "reveal": "Broomsticks, Bludgers and a Golden Snitch. A breather, officer." },
+      { "name": "Sepak takraw", "answer": "NEITHER", "reveal": "Volleyball with your feet. A medal sport at the Asian Games, never at the Olympics." }
+    ]
+  },
+  {
+    "id": 40,
+    "date": "2027-01-02",
+    "needsReview": true,
+    "categoryA": { "label": "Rare animals", "emoji": "🦓" },
+    "categoryB": { "label": "Pokémon", "emoji": "⚡" },
+    "shortTitle": "Rare Animals vs Pokémon",
+    "packages": [
+      { "name": "Magikarp", "answer": "B", "reveal": "The famously useless fish Pokémon. Be patient: it evolves into Gyarados." },
+      { "name": "Kakapo", "answer": "A", "reveal": "New Zealand's chubby, flightless night parrot. Critically endangered." },
+      { "name": "Quagga", "answer": "NEITHER", "reveal": "A half-striped zebra from South Africa. Not rare, sadly: it's extinct." },
+      { "name": "Dewgong", "answer": "B", "reveal": "A Water/Ice Pokémon. The real sea cow is spelled dugong." },
+      { "name": "Biyomon", "answer": "NEITHER", "reveal": "Sora's pink bird Digimon partner. Wrong franchise, officer." },
+      { "name": "Snow leopard", "answer": "A", "reveal": "The elusive 'ghost of the mountains' of Central Asia. A breather." },
+      { "name": "Hirola", "answer": "A", "reveal": "The critically endangered 'four-eyed antelope' of Kenya and Somalia." }
+    ]
+  },
+  {
+    "id": 41,
+    "date": "2027-01-03",
+    "needsReview": true,
+    "categoryA": { "label": "Tolkien characters", "emoji": "💍" },
+    "categoryB": { "label": "Prescription medications", "emoji": "💊" },
+    "shortTitle": "Tolkien vs Prescription Meds",
+    "packages": [
+      { "name": "Bilbo Baggins", "answer": "A", "reveal": "The hobbit who went there and back again, and found a certain ring." },
+      { "name": "Cosentyx", "answer": "B", "reveal": "Secukinumab, an injectable for psoriasis and some types of arthritis." },
+      { "name": "Colace", "answer": "NEITHER", "reveal": "An over-the-counter stool softener. No prescription needed." },
+      { "name": "Celebrimbor", "answer": "A", "reveal": "The elven-smith who forged the Rings of Power, with Sauron's 'help'." },
+      { "name": "Caplyta", "answer": "B", "reveal": "Lumateperone, used for schizophrenia and bipolar depression." },
+      { "name": "Treebeard", "answer": "A", "reveal": "The ancient Ent of Fangorn Forest. Never hasty." },
+      { "name": "Tauriel", "answer": "NEITHER", "reveal": "Invented for the Hobbit films. Tolkien never wrote her." }
+    ]
+  },
+  {
+    "id": 42,
+    "date": "2027-01-04",
+    "needsReview": true,
+    "categoryA": { "label": "Friends characters", "emoji": "☕" },
+    "categoryB": { "label": "Seinfeld characters", "emoji": "🥨" },
+    "shortTitle": "Friends vs Seinfeld",
+    "packages": [
+      { "name": "Gunther", "answer": "A", "reveal": "The Central Perk manager with a hopeless crush on Rachel." },
+      { "name": "Newman", "answer": "B", "reveal": "Jerry's mailman nemesis. 'Hello, Newman.'" },
+      { "name": "Niles Crane", "answer": "NEITHER", "reveal": "Frasier's fussy brother, from Frasier. Wrong sitcom." },
+      { "name": "David Puddy", "answer": "B", "reveal": "Elaine's on-again, off-again boyfriend, a face-painting Devils fan." },
+      { "name": "Estelle Leonard", "answer": "A", "reveal": "Joey's chain-smoking, not-very-good agent." },
+      { "name": "Kramer", "answer": "B", "reveal": "Jerry's neighbour, who slides through the door. A breather, officer." },
+      { "name": "Cliff Clavin", "answer": "NEITHER", "reveal": "The know-it-all mailman from Cheers. Newman isn't the only one." }
+    ]
+  },
+  {
+    "id": 43,
+    "date": "2027-01-05",
+    "needsReview": true,
+    "categoryA": { "label": "Cat breeds", "emoji": "🐈" },
+    "categoryB": { "label": "Fonts", "emoji": "🔤" },
+    "shortTitle": "Cat Breeds vs Fonts",
+    "packages": [
+      { "name": "Baskerville", "answer": "B", "reveal": "A transitional serif designed by John Baskerville in 18th-century Birmingham." },
+      { "name": "Ligature", "answer": "NEITHER", "reveal": "Two letters fused into one character, like æ. A typography term, not a font." },
+      { "name": "Burmilla", "answer": "A", "reveal": "A cat breed born from an accidental Burmese and Chinchilla Persian romance." },
+      { "name": "Pallas's cat", "answer": "NEITHER", "reveal": "A fluffy, grumpy-faced wild cat from Central Asia. Not a domestic breed." },
+      { "name": "Bodoni", "answer": "B", "reveal": "A high-contrast Italian serif, all razor-thin and heavy strokes." },
+      { "name": "Brush Script", "answer": "B", "reveal": "The wedding-invitation script that ships with Windows. A breather." },
+      { "name": "Nebelung", "answer": "A", "reveal": "A long-haired blue cat. The name is German for 'creature of the mist'." }
+    ]
+  },
+  {
+    "id": 44,
+    "date": "2027-01-06",
+    "needsReview": true,
+    "categoryA": { "label": "Muscles", "emoji": "💪" },
+    "categoryB": { "label": "Harry Potter spells", "emoji": "🪄" },
+    "shortTitle": "Muscles vs Harry Potter Spells",
+    "packages": [
+      { "name": "Gluteus maximus", "answer": "A", "reveal": "Your biggest muscle. You're probably sitting on it." },
+      { "name": "Alohomora", "answer": "B", "reveal": "The Unlocking Charm. Hermione's go-to for locked doors." },
+      { "name": "Trapezium", "answer": "NEITHER", "reveal": "A wrist bone, not a muscle. The muscle is the trapezius." },
+      { "name": "Buccinator", "answer": "A", "reveal": "Latin for 'trumpeter': the cheek muscle you use to blow." },
+      { "name": "Rictusempra", "answer": "B", "reveal": "The Tickling Charm Harry fired at Draco at the Duelling Club." },
+      { "name": "Hocus Pocus", "answer": "NEITHER", "reveal": "Old-school stage-magic patter. Not in any Hogwarts textbook." },
+      { "name": "Sartorius", "answer": "A", "reveal": "The body's longest muscle, running down the thigh. Latin for 'tailor'." }
+    ]
+  },
+  {
+    "id": 45,
+    "date": "2027-01-07",
+    "needsReview": true,
+    "categoryA": { "label": "Mythological creatures", "emoji": "🐉" },
+    "categoryB": { "label": "Dinosaurs", "emoji": "🦖" },
+    "shortTitle": "Mythical Creatures vs Dinosaurs",
+    "packages": [
+      { "name": "Kraken", "answer": "A", "reveal": "The ship-swallowing sea monster of Scandinavian folklore." },
+      { "name": "Carnotaurus", "answer": "B", "reveal": "A tiny-armed predator with bull-like horns. The name means 'meat-eating bull'." },
+      { "name": "Plesiosaurus", "answer": "NEITHER", "reveal": "A long-necked marine reptile, like Nessie's rumoured look. Not a dinosaur." },
+      { "name": "Manticore", "answer": "A", "reveal": "Lion's body, human head, spiked tail. From Persian legend." },
+      { "name": "Pachycephalosaurus", "answer": "B", "reveal": "A dome-headed dinosaur with a remarkably thick skull." },
+      { "name": "Cerberus", "answer": "A", "reveal": "The three-headed dog guarding the Greek underworld. A breather." },
+      { "name": "Quetzalcoatlus", "answer": "NEITHER", "reveal": "A giant flying pterosaur named after the Aztec god. Pterosaurs aren't dinosaurs." }
+    ]
+  },
+  {
+    "id": 46,
+    "date": "2027-01-08",
+    "needsReview": true,
+    "categoryA": { "label": "Pastries", "emoji": "🥐" },
+    "categoryB": { "label": "Medieval weapons", "emoji": "⚔️" },
+    "shortTitle": "Pastries vs Medieval Weapons",
+    "packages": [
+      { "name": "Bear claw", "answer": "A", "reveal": "A sweet, claw-shaped pastry. Dangerous only to diets." },
+      { "name": "Poleaxe", "answer": "B", "reveal": "An axe-headed pole weapon for knights fighting on foot." },
+      { "name": "Gladius", "answer": "NEITHER", "reveal": "The Roman legionary's short sword. Ancient, not medieval." },
+      { "name": "Pastel de nata", "answer": "A", "reveal": "Portugal's custard tart in a flaky, blistered pastry shell." },
+      { "name": "Rugelach", "answer": "A", "reveal": "Little rolled crescent pastries, filled with jam, nuts or chocolate." },
+      { "name": "Crème brûlée", "answer": "NEITHER", "reveal": "Baked custard with a torched sugar lid. No pastry involved." },
+      { "name": "Falchion", "answer": "B", "reveal": "A single-edged, slightly curved medieval sword. Sounds like a pastry, cuts like a cleaver." }
+    ]
+  },
+  {
+    "id": 47,
+    "date": "2027-01-09",
+    "needsReview": true,
+    "categoryA": { "label": "Real volcanoes", "emoji": "🌋" },
+    "categoryB": { "label": "Middle-earth places", "emoji": "🗺️" },
+    "shortTitle": "Volcanoes vs Middle-earth",
+    "packages": [
+      { "name": "Stromboli", "answer": "A", "reveal": "An Italian island volcano that has been erupting almost nonstop for centuries." },
+      { "name": "Weathertop", "answer": "B", "reveal": "The ruined hilltop where a Nazgûl stabbed Frodo." },
+      { "name": "Archenland", "answer": "NEITHER", "reveal": "A country in C.S. Lewis's Narnia books. Wrong fantasy map." },
+      { "name": "Popocatépetl", "answer": "A", "reveal": "An active volcano near Mexico City, nicknamed 'El Popo'." },
+      { "name": "Valyria", "answer": "NEITHER", "reveal": "The volcanic doomed empire of Game of Thrones. Wrong saga." },
+      { "name": "Mount Doom", "answer": "B", "reveal": "Middle-earth's own volcano, where the Ring was made and unmade." },
+      { "name": "Erebus", "answer": "A", "reveal": "A real, active volcano in Antarctica. The Lonely Mountain is Erebor." }
+    ]
+  },
+  {
+    "id": 48,
+    "date": "2027-01-10",
+    "needsReview": true,
+    "categoryA": { "label": "Taylor Swift songs", "emoji": "🧣" },
+    "categoryB": { "label": "Beyoncé songs", "emoji": "🐝" },
+    "shortTitle": "Taylor Swift vs Beyoncé",
+    "packages": [
+      { "name": "Getaway Car", "answer": "A", "reveal": "A Reputation track about a romance doomed from the start." },
+      { "name": "Irreplaceable", "answer": "B", "reveal": "'To the left, to the left': everything you own in a box." },
+      { "name": "Umbrella", "answer": "NEITHER", "reveal": "Rihanna's ella-ella-eh-eh. Neither of these two." },
+      { "name": "Love On Top", "answer": "B", "reveal": "From Beyoncé's album 4. The final choruses climb through four key changes." },
+      { "name": "Mastermind", "answer": "A", "reveal": "The Midnights closer about carefully engineering a romance." },
+      { "name": "Halo", "answer": "B", "reveal": "Beyoncé's soaring ballad from I Am... Sasha Fierce. A breather." },
+      { "name": "Love Song", "answer": "NEITHER", "reveal": "Sara Bareilles's hit. Taylor's is 'Love Story'." }
+    ]
+  },
+  {
+    "id": 49,
+    "date": "2027-01-11",
+    "needsReview": true,
+    "categoryA": { "label": "Herbs", "emoji": "🌿" },
+    "categoryB": { "label": "Roman gods", "emoji": "🏛️" },
+    "shortTitle": "Herbs vs Roman Gods",
+    "packages": [
+      { "name": "Janus", "answer": "B", "reveal": "Two-faced Roman god of doorways and beginnings. January is named after him." },
+      { "name": "Tarragon", "answer": "A", "reveal": "The anise-flavoured herb that makes béarnaise taste like béarnaise." },
+      { "name": "Hermes", "answer": "NEITHER", "reveal": "The Greek messenger god. His Roman counterpart is Mercury." },
+      { "name": "Lovage", "answer": "A", "reveal": "A tall herb that tastes like intense celery." },
+      { "name": "Terminus", "answer": "B", "reveal": "Roman god of boundary stones. Legend says he wouldn't budge even for Jupiter." },
+      { "name": "Nutmeg", "answer": "NEITHER", "reveal": "A spice from a seed, not a leafy herb. A breather." },
+      { "name": "Pomona", "answer": "B", "reveal": "Roman goddess of fruit trees and orchards. Not a herb, though she'd approve." }
+    ]
+  },
+  {
+    "id": 50,
+    "date": "2027-01-12",
+    "needsReview": true,
+    "categoryA": { "label": "Musical instruments", "emoji": "🎻" },
+    "categoryB": { "label": "Harry Potter creatures", "emoji": "🦄" },
+    "shortTitle": "Instruments vs Harry Potter Beasts",
+    "packages": [
+      { "name": "Niffler", "answer": "B", "reveal": "A platypus-like beast that steals anything shiny." },
+      { "name": "Theremin", "answer": "A", "reveal": "You play it without touching it, waving your hands near two antennas." },
+      { "name": "Jabberwock", "answer": "NEITHER", "reveal": "The beast from Lewis Carroll's nonsense poem, not Newt Scamander's suitcase." },
+      { "name": "Hurdy-gurdy", "answer": "A", "reveal": "A string instrument played by cranking a wheel that acts as the bow." },
+      { "name": "Bowtruckle", "answer": "B", "reveal": "A tiny stick-like tree guardian. Pickett is Newt's favourite." },
+      { "name": "Metronome", "answer": "NEITHER", "reveal": "It keeps time for musicians but makes no music of its own." },
+      { "name": "Crumhorn", "answer": "A", "reveal": "A curved Renaissance reed instrument. The name means 'crooked horn'." }
+    ]
+  },
+  {
+    "id": 51,
+    "date": "2027-01-13",
+    "needsReview": true,
+    "categoryA": { "label": "Philosophers", "emoji": "🤔" },
+    "categoryB": { "label": "WWE wrestlers", "emoji": "🤼" },
+    "shortTitle": "Philosophers vs WWE Wrestlers",
+    "packages": [
+      { "name": "Rey Mysterio", "answer": "B", "reveal": "The high-flying masked luchador, famous for the 619." },
+      { "name": "Kierkegaard", "answer": "A", "reveal": "Danish philosopher, often called the father of existentialism." },
+      { "name": "Nostradamus", "answer": "NEITHER", "reveal": "A French seer famous for cryptic prophecies. Not a philosopher, not a wrestler." },
+      { "name": "Hypatia", "answer": "A", "reveal": "Mathematician, astronomer and philosopher of ancient Alexandria." },
+      { "name": "Sheamus", "answer": "B", "reveal": "The pale Irish brawler with the Brogue Kick." },
+      { "name": "Socrates", "answer": "A", "reveal": "Never wrote anything down. Plato did that for him." },
+      { "name": "Orange Cassidy", "answer": "NEITHER", "reveal": "AEW's hands-in-pockets slacker. He's never wrestled for WWE." }
+    ]
+  },
+  {
+    "id": 52,
+    "date": "2027-01-14",
+    "needsReview": true,
+    "categoryA": { "label": "Nintendo characters", "emoji": "🍄" },
+    "categoryB": { "label": "Sega characters", "emoji": "🦔" },
+    "shortTitle": "Nintendo vs Sega",
+    "packages": [
+      { "name": "King Dedede", "answer": "A", "reveal": "Kirby's hammer-swinging, penguin-like rival in Dream Land." },
+      { "name": "Knuckles", "answer": "B", "reveal": "Sonic's red echidna frenemy, guardian of the Master Emerald." },
+      { "name": "Sackboy", "answer": "NEITHER", "reveal": "The knitted hero of LittleBigPlanet. A PlayStation character." },
+      { "name": "Captain Falcon", "answer": "A", "reveal": "F-Zero's helmeted racer. Falcon PUNCH!" },
+      { "name": "Alex Kidd", "answer": "B", "reveal": "Sega's mascot before Sonic, star of Alex Kidd in Miracle World." },
+      { "name": "Mega Man", "answer": "NEITHER", "reveal": "Capcom's Blue Bomber. A breather, officer." },
+      { "name": "Ulala", "answer": "B", "reveal": "The groovy, dancing space reporter from Space Channel 5." }
+    ]
+  },
+  {
+    "id": 53,
+    "date": "2027-01-15",
+    "needsReview": true,
+    "categoryA": { "label": "Card games", "emoji": "🃏" },
+    "categoryB": { "label": "Dog breeds", "emoji": "🐕" },
+    "shortTitle": "Card Games vs Dog Breeds",
+    "packages": [
+      { "name": "Cribbage", "answer": "A", "reveal": "Played with a pegboard. 'Fifteen-two, fifteen-four…'" },
+      { "name": "Borzoi", "answer": "B", "reveal": "The elegant, silky Russian wolfhound." },
+      { "name": "Yahtzee", "answer": "NEITHER", "reveal": "A dice game. No cards, no dogs." },
+      { "name": "Bezique", "answer": "A", "reveal": "A 19th-century French trick-taking game, a close cousin of pinochle." },
+      { "name": "Schipperke", "answer": "B", "reveal": "A small black Belgian barge dog. The name is often said to mean 'little skipper'." },
+      { "name": "Coyote", "answer": "NEITHER", "reveal": "A wild canine, not a domestic breed. Beep beep." },
+      { "name": "Sheepshead", "answer": "A", "reveal": "A trick-taking card game hugely popular in Wisconsin. Not a dog, not a sheep." }
+    ]
+  },
+  {
+    "id": 54,
+    "date": "2027-01-16",
+    "needsReview": true,
+    "categoryA": { "label": "Pokémon", "emoji": "🔴" },
+    "categoryB": { "label": "Digimon", "emoji": "📟" },
+    "shortTitle": "Pokémon vs Digimon",
+    "packages": [
+      { "name": "Gengar", "answer": "A", "reveal": "The grinning Ghost/Poison Pokémon that lurks in your shadow." },
+      { "name": "Palmon", "answer": "B", "reveal": "Mimi's flower-headed plant Digimon partner." },
+      { "name": "Kuriboh", "answer": "NEITHER", "reveal": "A furry little Yu-Gi-Oh! card monster. Wrong franchise entirely." },
+      { "name": "Kabutops", "answer": "A", "reveal": "A fossil Pokémon with scythes for arms." },
+      { "name": "Kabuterimon", "answer": "B", "reveal": "Izzy's giant beetle Digimon. Not a fossil Pokémon." },
+      { "name": "Dark Magician", "answer": "NEITHER", "reveal": "Yugi's signature Yu-Gi-Oh! card. A breather, officer." },
+      { "name": "Seadramon", "answer": "B", "reveal": "A sea-serpent Digimon. Seadra, without the -mon, is the Pokémon." }
+    ]
+  },
+  {
+    "id": 55,
+    "date": "2027-01-17",
+    "needsReview": true,
+    "categoryA": { "label": "Rivers", "emoji": "🏞️" },
+    "categoryB": { "label": "Shakespeare characters", "emoji": "🎭" },
+    "shortTitle": "Rivers vs Shakespeare",
+    "packages": [
+      { "name": "Benvolio", "answer": "B", "reveal": "Romeo's peace-keeping cousin. The name means 'goodwill'." },
+      { "name": "Zambezi", "answer": "A", "reveal": "The river that plunges over Victoria Falls." },
+      { "name": "Titicaca", "answer": "NEITHER", "reveal": "A lake high in the Andes, shared by Peru and Bolivia. Not a river." },
+      { "name": "Volumnia", "answer": "B", "reveal": "Coriolanus's formidable, ambitious mother." },
+      { "name": "Faustus", "answer": "NEITHER", "reveal": "The scholar who sells his soul, in Christopher Marlowe's play, not Shakespeare's." },
+      { "name": "Shylock", "answer": "B", "reveal": "The moneylender who wants his pound of flesh. A breather." },
+      { "name": "Avon", "answer": "A", "reveal": "A river (several, actually). Shakespeare grew up beside one, but no character is called Avon." }
+    ]
+  },
+  {
+    "id": 56,
+    "date": "2027-01-18",
+    "needsReview": true,
+    "categoryA": { "label": "Horse breeds", "emoji": "🐎" },
+    "categoryB": { "label": "Cocktails", "emoji": "🍸" },
+    "shortTitle": "Horse Breeds vs Cocktails",
+    "packages": [
+      { "name": "Lipizzaner", "answer": "A", "reveal": "The white dancing horses of Vienna's Spanish Riding School." },
+      { "name": "Clover Club", "answer": "B", "reveal": "Gin, raspberry and egg white, named after a Philadelphia gentlemen's club." },
+      { "name": "Black Beauty", "answer": "NEITHER", "reveal": "The horse from Anna Sewell's novel. A character, not a breed." },
+      { "name": "Akhal-Teke", "answer": "A", "reveal": "A Turkmen breed whose coat shines with a metallic sheen." },
+      { "name": "Hanky Panky", "answer": "B", "reveal": "Gin, sweet vermouth and Fernet-Branca, created by Ada Coleman at the Savoy." },
+      { "name": "Galliano", "answer": "NEITHER", "reveal": "A bright yellow Italian liqueur. An ingredient, not a cocktail." },
+      { "name": "Jack Rose", "answer": "B", "reveal": "Applejack, grenadine and lemon. Sounds like a racehorse; drinks like a classic." }
+    ]
+  },
+  {
+    "id": 57,
+    "date": "2027-01-19",
+    "needsReview": true,
+    "categoryA": { "label": "Bird species", "emoji": "🐦" },
+    "categoryB": { "label": "Star Wars creatures", "emoji": "🌌" },
+    "shortTitle": "Birds vs Star Wars Creatures",
+    "packages": [
+      { "name": "Tauntaun", "answer": "B", "reveal": "The smelly snow lizard Han rides on Hoth. 'And I thought they smelled bad on the outside.'" },
+      { "name": "Shoebill", "answer": "A", "reveal": "A huge African wading bird with a beak like a clog." },
+      { "name": "Tribble", "answer": "NEITHER", "reveal": "The fuzzy, fast-breeding critter from Star Trek. Wrong galaxy." },
+      { "name": "Mynock", "answer": "B", "reveal": "Leathery space parasites that chew on the Millennium Falcon's power cables." },
+      { "name": "Potoo", "answer": "A", "reveal": "A night bird that disguises itself as a broken branch. Its face is unforgettable." },
+      { "name": "Flying fox", "answer": "NEITHER", "reveal": "A fruit bat. It flies, but it's a mammal. A breather." },
+      { "name": "Bananaquit", "answer": "A", "reveal": "A small yellow Caribbean songbird with a sweet tooth for nectar." }
+    ]
+  },
+  {
+    "id": 58,
+    "date": "2027-01-20",
+    "needsReview": true,
+    "categoryA": { "label": "Sauces", "emoji": "🥫" },
+    "categoryB": { "label": "Dances", "emoji": "💃" },
+    "shortTitle": "Sauces vs Dances",
+    "packages": [
+      { "name": "Chimichurri", "answer": "A", "reveal": "Argentina's parsley-and-garlic steak sauce." },
+      { "name": "Lambada", "answer": "B", "reveal": "The hip-swinging 'forbidden dance' from Brazil." },
+      { "name": "Roux", "answer": "NEITHER", "reveal": "Flour cooked in fat: the base of many sauces, but not a sauce itself." },
+      { "name": "Romesco", "answer": "A", "reveal": "A Catalan sauce of roasted red peppers, nuts and garlic." },
+      { "name": "Bourrée", "answer": "B", "reveal": "A brisk French Baroque dance. Bach wrote plenty of them." },
+      { "name": "Gazpacho", "answer": "NEITHER", "reveal": "A cold Spanish tomato soup. Delicious, but you can't dance it." },
+      { "name": "Soubise", "answer": "A", "reveal": "A classic French onion sauce: béchamel plus slow-cooked onions." }
+    ]
+  },
+  {
+    "id": 59,
+    "date": "2027-01-21",
+    "needsReview": true,
+    "categoryA": { "label": "Real spacecraft", "emoji": "🛰️" },
+    "categoryB": { "label": "Fictional spaceships", "emoji": "🛸" },
+    "shortTitle": "Real vs Fictional Spacecraft",
+    "packages": [
+      { "name": "Millennium Falcon", "answer": "B", "reveal": "Han Solo's hunk of junk. Fastest in the galaxy, allegedly." },
+      { "name": "Sputnik", "answer": "A", "reveal": "The first artificial satellite, launched by the Soviet Union." },
+      { "name": "Red October", "answer": "NEITHER", "reveal": "The fictional Soviet submarine from The Hunt for Red October. Wrong ocean." },
+      { "name": "Cassini", "answer": "A", "reveal": "Orbited Saturn for years, then dived into the planet on purpose." },
+      { "name": "Rocinante", "answer": "B", "reveal": "The Expanse's scrappy gunship, named after Don Quixote's horse." },
+      { "name": "Spruce Goose", "answer": "NEITHER", "reveal": "Howard Hughes's giant wooden flying boat. It flew once, barely above the water." },
+      { "name": "Philae", "answer": "A", "reveal": "A real lander that bounced onto the surface of a comet." }
+    ]
+  },
+  {
+    "id": 60,
+    "date": "2027-01-22",
+    "needsReview": true,
+    "categoryA": { "label": "Board games", "emoji": "🎲" },
+    "categoryB": { "label": "Prescription medications", "emoji": "💉" },
+    "shortTitle": "Board Games vs Prescription Meds",
+    "packages": [
+      { "name": "Crestor", "answer": "B", "reveal": "Rosuvastatin, a cholesterol-lowering statin." },
+      { "name": "Carcassonne", "answer": "A", "reveal": "A tile-laying game named after a walled medieval French city." },
+      { "name": "Chloraseptic", "answer": "NEITHER", "reveal": "An over-the-counter sore-throat spray. No prescription needed." },
+      { "name": "Cascadia", "answer": "A", "reveal": "A tile game about building Pacific Northwest habitats and wildlife." },
+      { "name": "Creon", "answer": "B", "reveal": "Pancreatic enzymes in a capsule, for people who can't digest food properly." },
+      { "name": "Tetris", "answer": "NEITHER", "reveal": "A falling-block video game. No board, no prescription. A breather." },
+      { "name": "Concordia", "answer": "A", "reveal": "A strategy game about trading across the Roman Empire. Not a pill." }
+    ]
+  },
+  {
+    "id": 61,
+    "date": "2027-01-23",
+    "needsReview": true,
+    "categoryA": { "label": "James Bond villains", "emoji": "🍸" },
+    "categoryB": { "label": "Batman villains", "emoji": "🦇" },
+    "shortTitle": "Bond Villains vs Batman Villains",
+    "packages": [
+      { "name": "Oddjob", "answer": "A", "reveal": "Goldfinger's henchman, with a razor-rimmed bowler hat." },
+      { "name": "Mr. Freeze", "answer": "B", "reveal": "Gotham's cryo-suited villain. Everybody chill." },
+      { "name": "Dr. Evil", "answer": "NEITHER", "reveal": "Austin Powers's nemesis. A Bond parody, not a Bond villain." },
+      { "name": "Scaramanga", "answer": "A", "reveal": "The Man with the Golden Gun. Also has a third nipple." },
+      { "name": "Black Mask", "answer": "B", "reveal": "Gotham crime boss whose mask was carved from his father's coffin." },
+      { "name": "Lex Luthor", "answer": "NEITHER", "reveal": "Superman's arch-enemy. Wrong hero, wrong city. A breather." },
+      { "name": "Hugo Strange", "answer": "B", "reveal": "A mad psychiatrist and one of Batman's oldest foes. Not to be confused with Hugo Drax." }
+    ]
+  },
+  {
+    "id": 62,
+    "date": "2027-01-24",
+    "needsReview": true,
+    "categoryA": { "label": "Scotch whisky distilleries", "emoji": "🥃" },
+    "categoryB": { "label": "Harry Potter characters", "emoji": "⚡" },
+    "shortTitle": "Scotch Distilleries vs Harry Potter",
+    "packages": [
+      { "name": "Talisker", "answer": "A", "reveal": "The Isle of Skye's peppery, smoky single malt." },
+      { "name": "Kingsley Shacklebolt", "answer": "B", "reveal": "The deep-voiced Auror who becomes Minister for Magic." },
+      { "name": "Yamazaki", "answer": "NEITHER", "reveal": "A Japanese whisky distillery between Osaka and Kyoto. Great dram, wrong country." },
+      { "name": "Bruichladdich", "answer": "A", "reveal": "An Islay distillery. Say it 'brook-LADDIE'." },
+      { "name": "Mildred Hubble", "answer": "NEITHER", "reveal": "Star of The Worst Witch. A different magic school entirely." },
+      { "name": "Dobby", "answer": "B", "reveal": "Master has given Dobby a sock. A breather, officer." },
+      { "name": "Rufus Scrimgeour", "answer": "B", "reveal": "Minister for Magic after Fudge. A Scottish surname, not a distillery." }
+    ]
+  },
+  {
+    "id": 63,
+    "date": "2027-01-25",
+    "needsReview": true,
+    "categoryA": { "label": "Wrestling moves", "emoji": "🤼" },
+    "categoryB": { "label": "Yoga poses", "emoji": "🧘" },
+    "shortTitle": "Wrestling Moves vs Yoga Poses",
+    "packages": [
+      { "name": "Boston crab", "answer": "A", "reveal": "Flip them face-down, sit back, bend their legs toward their head. Ouch." },
+      { "name": "Plow pose", "answer": "B", "reveal": "Lie back and swing your legs over your head until your toes touch the floor." },
+      { "name": "The Hundred", "answer": "NEITHER", "reveal": "A Pilates exercise: pump your arms while you breathe. Different mat, officer." },
+      { "name": "Cobra clutch", "answer": "A", "reveal": "A wrestling hold that wraps an arm around the head. Yoga's cobra is just a backbend." },
+      { "name": "Garland pose", "answer": "B", "reveal": "Malasana: a deep yoga squat with palms pressed together." },
+      { "name": "Grand jeté", "answer": "NEITHER", "reveal": "A big ballet leap. Too graceful for the ring. A breather." },
+      { "name": "Shooting star press", "answer": "A", "reveal": "A backflip off the top rope onto a lying opponent. Sounds serene; isn't." }
+    ]
+  },
+  {
+    "id": 64,
+    "date": "2027-01-26",
+    "needsReview": true,
+    "categoryA": { "label": "Insects", "emoji": "🐛" },
+    "categoryB": { "label": "Rock bands", "emoji": "🎸" },
+    "shortTitle": "Insects vs Rock Bands",
+    "packages": [
+      { "name": "Iron Butterfly", "answer": "B", "reveal": "The psychedelic band behind 'In-A-Gadda-Da-Vida'." },
+      { "name": "Stick insect", "answer": "A", "reveal": "A twig with legs. Some are among the longest insects alive." },
+      { "name": "Woodlouse", "answer": "NEITHER", "reveal": "A crustacean, not an insect: related to crabs and shrimp." },
+      { "name": "Buzzcocks", "answer": "B", "reveal": "Manchester punk pioneers behind 'Ever Fallen in Love'." },
+      { "name": "Assassin bug", "answer": "A", "reveal": "A predatory insect that stabs its prey with a needle-like beak." },
+      { "name": "Bananarama", "answer": "NEITHER", "reveal": "The British pop trio behind 'Venus'. Pop, not rock. A breather." },
+      { "name": "Scorpions", "answer": "B", "reveal": "German hard rockers behind 'Wind of Change'. Real scorpions aren't insects anyway." }
+    ]
+  },
+  {
+    "id": 65,
+    "date": "2027-01-27",
+    "needsReview": true,
+    "categoryA": { "label": "Fish species", "emoji": "🐟" },
+    "categoryB": { "label": "Car models", "emoji": "🚗" },
+    "shortTitle": "Fish vs Car Models",
+    "packages": [
+      { "name": "Halibut", "answer": "A", "reveal": "A giant flatfish with both eyes on one side of its head." },
+      { "name": "Murciélago", "answer": "B", "reveal": "A Lamborghini named after a legendary fighting bull. The word means 'bat'." },
+      { "name": "Manatee", "answer": "NEITHER", "reveal": "A sea cow: a mammal, not a fish. And definitely not a car." },
+      { "name": "Touareg", "answer": "B", "reveal": "Volkswagen's big SUV, named after the Tuareg people of the Sahara." },
+      { "name": "Arapaima", "answer": "A", "reveal": "A huge Amazonian fish that gulps air at the surface." },
+      { "name": "Pufferfish", "answer": "A", "reveal": "Inflates when threatened. Definitely not a hatchback. A breather." },
+      { "name": "Nautilus", "answer": "NEITHER", "reveal": "A shelled sea creature related to squid and octopus. Not a fish, not a car." }
+    ]
+  },
+  {
+    "id": 66,
+    "date": "2027-01-28",
+    "needsReview": true,
+    "categoryA": { "label": "Fictional detectives", "emoji": "🔍" },
+    "categoryB": { "label": "Fictional doctors", "emoji": "🩺" },
+    "shortTitle": "Fictional Detectives vs Doctors",
+    "packages": [
+      { "name": "Columbo", "answer": "A", "reveal": "The rumpled LAPD lieutenant. 'Just one more thing…'" },
+      { "name": "Hawkeye Pierce", "answer": "B", "reveal": "The wisecracking army surgeon from M*A*S*H." },
+      { "name": "Atticus Finch", "answer": "NEITHER", "reveal": "The lawyer in To Kill a Mockingbird. Fights injustice, doesn't solve mysteries." },
+      { "name": "Lord Peter Wimsey", "answer": "A", "reveal": "Dorothy L. Sayers's aristocratic amateur sleuth." },
+      { "name": "Doogie Howser", "answer": "B", "reveal": "The teenage genius physician from Doogie Howser, M.D." },
+      { "name": "Dr. Seuss", "answer": "NEITHER", "reveal": "Pen name of author Theodor Geisel: a real person, and not a medical doctor." },
+      { "name": "Yuri Zhivago", "answer": "B", "reveal": "Pasternak's poet-physician hero in Doctor Zhivago." }
+    ]
+  },
+  {
+    "id": 67,
+    "date": "2027-01-29",
+    "needsReview": true,
+    "categoryA": { "label": "Real plants", "emoji": "🌱" },
+    "categoryB": { "label": "Harry Potter plants", "emoji": "🧪" },
+    "shortTitle": "Real Plants vs Harry Potter Plants",
+    "packages": [
+      { "name": "Venus flytrap", "answer": "A", "reveal": "A real carnivorous plant from the Carolinas. Snap." },
+      { "name": "Gillyweed", "answer": "B", "reveal": "Harry eats it to grow gills for the Triwizard lake task." },
+      { "name": "Triffid", "answer": "NEITHER", "reveal": "The walking killer plants from The Day of the Triffids." },
+      { "name": "Squirting cucumber", "answer": "A", "reveal": "A real plant that fires its seeds out in a jet of slime." },
+      { "name": "Bubotuber", "answer": "B", "reveal": "Its pus cures acne. Harry squeezed them in Herbology." },
+      { "name": "Fly agaric", "answer": "NEITHER", "reveal": "The red-and-white toadstool. A fungus, not a plant. A breather." },
+      { "name": "Fluxweed", "answer": "B", "reveal": "Picked at the full moon for Polyjuice Potion. Purely magical." }
+    ]
+  },
+  {
+    "id": 68,
+    "date": "2027-01-30",
+    "needsReview": true,
+    "categoryA": { "label": "Tennis terms", "emoji": "🎾" },
+    "categoryB": { "label": "Golf terms", "emoji": "⛳" },
+    "shortTitle": "Tennis vs Golf Terms",
+    "packages": [
+      { "name": "Deuce", "answer": "A", "reveal": "Forty-all. Now you need two points in a row." },
+      { "name": "Mulligan", "answer": "B", "reveal": "A do-over shot in a friendly round. Not in the rulebook." },
+      { "name": "Turkey", "answer": "NEITHER", "reveal": "Three strikes in a row in bowling. Gobble gobble." },
+      { "name": "Bagel", "answer": "A", "reveal": "Slang for winning a set 6–0. The zero looks like a bagel." },
+      { "name": "Condor", "answer": "B", "reveal": "Four under par on a single hole. Even rarer than an albatross." },
+      { "name": "Fairway", "answer": "B", "reveal": "The nicely mown strip between tee and green. A breather." },
+      { "name": "Kitchen", "answer": "NEITHER", "reveal": "Pickleball's no-volley zone by the net. Close, but wrong court." }
+    ]
+  },
+  {
+    "id": 69,
+    "date": "2027-01-31",
+    "needsReview": true,
+    "categoryA": { "label": "Breads of the world", "emoji": "🍞" },
+    "categoryB": { "label": "Martial arts", "emoji": "🥋" },
+    "shortTitle": "Breads vs Martial Arts",
+    "packages": [
+      { "name": "Pumpernickel", "answer": "A", "reveal": "Dense, dark German rye bread, baked low and slow." },
+      { "name": "Wing Chun", "answer": "B", "reveal": "Close-range kung fu. Ip Man taught it to a young Bruce Lee." },
+      { "name": "Feng shui", "answer": "NEITHER", "reveal": "The Chinese art of arranging your space. Calming, not combat." },
+      { "name": "Injera", "answer": "A", "reveal": "Spongy, sour Ethiopian flatbread that doubles as your cutlery." },
+      { "name": "Bartitsu", "answer": "B", "reveal": "A Victorian mix of jujitsu and cane fighting. Sherlock Holmes knew 'baritsu'." },
+      { "name": "Udon", "answer": "NEITHER", "reveal": "Thick Japanese wheat noodles. Not bread, can't throw a punch. A breather." },
+      { "name": "Silat", "answer": "B", "reveal": "A Southeast Asian martial art of strikes, throws and blades, big in Indonesia and Malaysia." }
+    ]
+  }
+]

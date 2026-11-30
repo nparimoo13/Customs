@@ -1,6 +1,6 @@
-import { describe, expect, it } from "vitest";
-import { ALL_PUZZLES, resolveDateKey, selectPuzzle } from "./puzzle";
-import { addDays, localDateKey } from "./date";
+import { describe, expect, it, vi } from "vitest";
+import { loadPuzzle, resolveDateKey, selectPuzzle, shareTitle, type MonthLoaders } from "./puzzle";
+import { addDays } from "./date";
 import type { Puzzle } from "./types";
 
 const make = (id: number, date: string): Puzzle => ({
@@ -12,6 +12,11 @@ const make = (id: number, date: string): Puzzle => ({
 });
 
 const SET = [make(1, "2026-01-01"), make(2, "2026-01-02"), make(3, "2026-01-03")];
+
+const MONTH_FILES = import.meta.glob<Puzzle[]>("../puzzles/*.json", { import: "default", eager: true });
+const ALL_PUZZLES = Object.values(MONTH_FILES)
+  .flat()
+  .sort((a, b) => a.date.localeCompare(b.date));
 
 describe("selectPuzzle", () => {
   it("returns the exact puzzle for its date", () => {
@@ -55,17 +60,65 @@ describe("selectPuzzle", () => {
   it("never returns an empty puzzle for any day in the next two years", () => {
     const start = ALL_PUZZLES[0].date;
     for (let i = 0; i < 730; i++) {
-      expect(selectPuzzle(addDays(start, i)).packages).toHaveLength(7);
+      expect(selectPuzzle(addDays(start, i), ALL_PUZZLES).packages).toHaveLength(7);
+    }
+  });
+});
+
+describe("loadPuzzle", () => {
+  const months = (): MonthLoaders => ({
+    "../puzzles/2026-01.json": vi.fn(async () => SET),
+    "../puzzles/2026-02.json": vi.fn(async () => [make(32, "2026-02-01")]),
+  });
+
+  it("only loads the month that contains the date", async () => {
+    const m = months();
+    expect((await loadPuzzle("2026-01-02", m)).id).toBe(2);
+    expect(m["../puzzles/2026-01.json"]).toHaveBeenCalledOnce();
+    expect(m["../puzzles/2026-02.json"]).not.toHaveBeenCalled();
+  });
+
+  it("falls back across all months when a day has no puzzle", async () => {
+    const p = await loadPuzzle("2026-03-01", months());
+    expect(p.date).toBe("2026-03-01");
+    expect(p.id).toBe(60);
+  });
+
+  it("falls back when the month file exists but is missing that day", async () => {
+    const m = months();
+    const p = await loadPuzzle("2026-01-20", m);
+    expect(p).toMatchObject({ id: 20, date: "2026-01-20" });
+    expect(m["../puzzles/2026-02.json"]).toHaveBeenCalled();
+  });
+
+  it("propagates a failed chunk download so the app can show an error", async () => {
+    const broken: MonthLoaders = { "../puzzles/2026-01.json": () => Promise.reject(new Error("offline")) };
+    await expect(loadPuzzle("2026-01-02", broken)).rejects.toThrow("offline");
+  });
+
+  it("rejects when there are no puzzles at all", async () => {
+    await expect(loadPuzzle("2026-01-02", {})).rejects.toThrow("No puzzles available");
+  });
+
+  it("loads the real puzzle for every scheduled day", async () => {
+    for (const p of ALL_PUZZLES) {
+      expect((await loadPuzzle(p.date)).id).toBe(p.id);
     }
   });
 });
 
 describe("resolveDateKey", () => {
-  const now = new Date(2026, 10, 24, 23, 30);
+  const now = new Date("2026-11-25T07:30:00Z"); // 11:30 PM Nov 24 in California
 
-  it("uses the local date", () => {
+  it("uses the Pacific date, not the player's local date", () => {
     expect(resolveDateKey("", false, now)).toBe("2026-11-24");
-    expect(localDateKey(new Date(2026, 0, 5, 0, 1))).toBe("2026-01-05");
+    expect(resolveDateKey("", false, new Date("2026-11-25T08:00:00Z"))).toBe("2026-11-25");
+  });
+
+  it("ignores ?date= without a value and other parameters", () => {
+    expect(resolveDateKey("?date=", true, now)).toBe("2026-11-24");
+    expect(resolveDateKey("?utm_source=x", true, now)).toBe("2026-11-24");
+    expect(resolveDateKey("?utm_source=x&date=2027-01-02", true, now)).toBe("2027-01-02");
   });
 
   it("honours ?date= only in dev", () => {
@@ -79,7 +132,20 @@ describe("resolveDateKey", () => {
   });
 });
 
-describe("puzzles.json content", () => {
+describe("shareTitle", () => {
+  it("prefers the short title and falls back to 'A vs B'", () => {
+    expect(shareTitle({ ...make(1, "2026-01-01"), shortTitle: "Short" })).toBe("Short");
+    expect(shareTitle(make(1, "2026-01-01"))).toBe("A vs B");
+  });
+});
+
+describe("puzzle content", () => {
+  it("keeps every puzzle in the month file named after its date", () => {
+    for (const [path, puzzles] of Object.entries(MONTH_FILES)) {
+      for (const p of puzzles) expect(path, `puzzle ${p.id}`).toContain(`${p.date.slice(0, 7)}.json`);
+    }
+  });
+
   it("has unique ids and dates, and exactly 7 packages each", () => {
     expect(new Set(ALL_PUZZLES.map((p) => p.id)).size).toBe(ALL_PUZZLES.length);
     expect(new Set(ALL_PUZZLES.map((p) => p.date)).size).toBe(ALL_PUZZLES.length);
@@ -90,6 +156,14 @@ describe("puzzles.json content", () => {
         expect(pkg.reveal.length).toBeGreaterThan(0);
       }
     }
+  });
+
+  it("schedules one puzzle per day with consecutive numbers", () => {
+    ALL_PUZZLES.forEach((p, i) => {
+      if (i === 0) return;
+      expect(p.date, `puzzle ${p.id}`).toBe(addDays(ALL_PUZZLES[i - 1].date, 1));
+      expect(p.id, p.date).toBe(ALL_PUZZLES[i - 1].id + 1);
+    });
   });
 
   it("gives every generated puzzle at least 2 Neither items and a review flag", () => {

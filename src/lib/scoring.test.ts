@@ -1,9 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { firstMistakeIndex, isWin, rankTitle, scoreAnswers } from "./scoring";
-import { ALL_PUZZLES } from "./puzzle";
-import type { PlayerAnswer } from "./types";
+import { WIN_THRESHOLD, firstMistakeIndex, isCorrect, isWin, rankTitle, scoreAnswers } from "./scoring";
+import november from "../puzzles/2026-11.json";
+import type { PlayerAnswer, Puzzle } from "./types";
 
-const day1 = ALL_PUZZLES[0];
+const day1 = (november as Puzzle[])[0];
 const perfect = day1.packages.map((p) => p.answer);
 
 describe("scoreAnswers", () => {
@@ -20,6 +20,18 @@ describe("scoreAnswers", () => {
 
   it("scores an empty answer list as 0", () => {
     expect(scoreAnswers(day1, [])).toBe(0);
+  });
+});
+
+describe("isCorrect", () => {
+  it("matches the package's bin", () => {
+    expect(isCorrect(day1, 0, day1.packages[0].answer)).toBe(true);
+    expect(isCorrect(day1, 0, day1.packages[0].answer === "A" ? "B" : "A")).toBe(false);
+  });
+
+  it("treats a timeout and an out-of-range package as wrong", () => {
+    expect(isCorrect(day1, 0, null)).toBe(false);
+    expect(isCorrect(day1, 99, "A")).toBe(false);
   });
 });
 
@@ -40,6 +52,8 @@ describe("rankTitle", () => {
 
 describe("isWin / firstMistakeIndex", () => {
   it("treats 5 or more as a win", () => {
+    expect(WIN_THRESHOLD).toBe(5);
+    expect(isWin(0)).toBe(false);
     expect(isWin(4)).toBe(false);
     expect(isWin(5)).toBe(true);
     expect(isWin(7)).toBe(true);
@@ -51,5 +65,10 @@ describe("isWin / firstMistakeIndex", () => {
     answers[4] = null;
     answers[2] = "A";
     expect(firstMistakeIndex(day1, answers)).toBe(2);
+  });
+
+  it("treats unanswered packages as mistakes", () => {
+    expect(firstMistakeIndex(day1, perfect.slice(0, 3))).toBe(3);
+    expect(firstMistakeIndex(day1, [])).toBe(0);
   });
 });

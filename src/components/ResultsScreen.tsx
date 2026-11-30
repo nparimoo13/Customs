@@ -3,7 +3,7 @@ import type { PlayerAnswer, Puzzle, Stats } from "../lib/types";
 import { isCorrect, rankTitle, scoreAnswers } from "../lib/scoring";
 import { shareText } from "../lib/share";
 import { binLabel } from "../lib/bins";
-import { formatCountdown, msUntilLocalMidnight } from "../lib/date";
+import { formatCountdown, msUntilNextMidnight } from "../lib/date";
 import { ShareButton } from "./ShareButton";
 import { StatsPanel } from "./StatsPanel";
 
@@ -17,10 +17,10 @@ interface ResultsScreenProps {
 }
 
 function useCountdown(onZero: () => void): string {
-  const [ms, setMs] = useState(() => msUntilLocalMidnight());
+  const [ms, setMs] = useState(() => msUntilNextMidnight());
   useEffect(() => {
     const id = window.setInterval(() => {
-      const left = msUntilLocalMidnight();
+      const left = msUntilNextMidnight();
       setMs(left);
       if (left <= 1000) onZero();
     }, 1000);
@@ -64,6 +64,7 @@ export function ResultsScreen({ puzzle, answers, stats, today, colorBlind, onNew
           <span className="font-stencil text-lg tabular-nums" role="timer">
             {countdown}
           </span>
+          <span className="block text-xs text-ink-soft">New puzzle every day at midnight Pacific time</span>
         </p>
       </div>
 

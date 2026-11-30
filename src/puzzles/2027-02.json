@@ -1,0 +1,478 @@
+[
+  {
+    "id": 70,
+    "date": "2027-02-01",
+    "needsReview": true,
+    "categoryA": { "label": "Fonts", "emoji": "🔤" },
+    "categoryB": { "label": "Cheeses", "emoji": "🧀" },
+    "shortTitle": "Fonts vs Cheeses",
+    "packages": [
+      { "name": "Calibri", "answer": "A", "reveal": "Microsoft Office's default font for years, until Aptos took over." },
+      { "name": "Comté", "answer": "B", "reveal": "A firm, nutty cow's-milk cheese from France's Jura mountains." },
+      { "name": "Cambozola", "answer": "B", "reveal": "A German blue cheese: think Camembert meets Gorgonzola." },
+      { "name": "Glyph", "answer": "NEITHER", "reveal": "A single character's shape. Fonts are made of them, but it isn't one." },
+      { "name": "Cochin", "answer": "A", "reveal": "A serif typeface named after Charles-Nicolas Cochin, an 18th-century French engraver." },
+      { "name": "Crème fraîche", "answer": "NEITHER", "reveal": "Thick, tangy cultured cream. Dairy, yes. Cheese, no." },
+      { "name": "Cantal", "answer": "B", "reveal": "A firm cow's-milk cheese from the Auvergne, one of France's oldest. Not a font." }
+    ]
+  },
+  {
+    "id": 71,
+    "date": "2027-02-02",
+    "needsReview": true,
+    "categoryA": { "label": "Rodents", "emoji": "🐀" },
+    "categoryB": { "label": "Marsupials", "emoji": "🦘" },
+    "shortTitle": "Rodents vs Marsupials",
+    "packages": [
+      { "name": "Beaver", "answer": "A", "reveal": "Nature's dam builder, with orange, iron-tough front teeth." },
+      { "name": "Quokka", "answer": "B", "reveal": "The 'smiling' marsupial of Rottnest Island, Western Australia." },
+      { "name": "Jackrabbit", "answer": "NEITHER", "reveal": "Actually a hare, and a lagomorph like all rabbits and hares. Not a rodent." },
+      { "name": "Kangaroo rat", "answer": "A", "reveal": "A hopping desert rodent from North America. No pouch, no kangaroo." },
+      { "name": "Echidna", "answer": "NEITHER", "reveal": "An egg-laying monotreme. Australian and grows a pouch, but no marsupial." },
+      { "name": "Tasmanian devil", "answer": "B", "reveal": "A carnivorous marsupial with a scream to match the name." },
+      { "name": "Musky rat-kangaroo", "answer": "B", "reveal": "Despite the 'rat', a marsupial: the smallest living relative of kangaroos." }
+    ]
+  },
+  {
+    "id": 72,
+    "date": "2027-02-03",
+    "needsReview": true,
+    "categoryA": { "label": "Wine grapes", "emoji": "🍇" },
+    "categoryB": { "label": "Harry Potter spells", "emoji": "🪄" },
+    "shortTitle": "Wine Grapes vs HP Spells",
+    "packages": [
+      { "name": "Expelliarmus", "answer": "B", "reveal": "The Disarming Charm. Harry's signature move." },
+      { "name": "Grenache", "answer": "A", "reveal": "A red grape behind Châteauneuf-du-Pape and plenty of rosé." },
+      { "name": "Chianti", "answer": "NEITHER", "reveal": "A Tuscan wine, not a grape. It's made mostly from Sangiovese." },
+      { "name": "Serpensortia", "answer": "B", "reveal": "Conjures a snake from the wand tip. Draco cast it at the Duelling Club." },
+      { "name": "Felix Felicis", "answer": "NEITHER", "reveal": "Liquid luck. A potion you drink, not a spell you cast." },
+      { "name": "Lumos", "answer": "B", "reveal": "Lights up the wand tip. A breather." },
+      { "name": "Xinomavro", "answer": "A", "reveal": "A Greek red grape. The name means 'sour-black'. Not an incantation." }
+    ]
+  },
+  {
+    "id": 73,
+    "date": "2027-02-04",
+    "needsReview": true,
+    "categoryA": { "label": "NFL teams", "emoji": "🏈" },
+    "categoryB": { "label": "NHL teams", "emoji": "🏒" },
+    "shortTitle": "NFL vs NHL Teams",
+    "packages": [
+      { "name": "Bengals", "answer": "A", "reveal": "Cincinnati's NFL team, in tiger stripes." },
+      { "name": "Maple Leafs", "answer": "B", "reveal": "Toronto's NHL team, one of the Original Six." },
+      { "name": "Sounders", "answer": "NEITHER", "reveal": "Seattle's MLS soccer team. Seattle's hockey team is the Kraken." },
+      { "name": "Titans", "answer": "A", "reveal": "Tennessee's NFL team, formerly the Houston Oilers." },
+      { "name": "Roughriders", "answer": "NEITHER", "reveal": "Saskatchewan's CFL team. Football, yes. NFL, no." },
+      { "name": "Bruins", "answer": "B", "reveal": "Boston's NHL team. A breather." },
+      { "name": "Mammoth", "answer": "B", "reveal": "Utah's NHL team, renamed from Utah Hockey Club in 2025." }
+    ]
+  },
+  {
+    "id": 74,
+    "date": "2027-02-05",
+    "needsReview": true,
+    "categoryA": { "label": "Cocktails", "emoji": "🍸" },
+    "categoryB": { "label": "Pokémon", "emoji": "⚡" },
+    "shortTitle": "Cocktails vs Pokémon",
+    "packages": [
+      { "name": "Togepi", "answer": "B", "reveal": "The spiky little egg Pokémon. An easy one." },
+      { "name": "Piña Colada", "answer": "A", "reveal": "Rum, coconut and pineapple. If you like getting caught in the rain." },
+      { "name": "Tentomon", "answer": "NEITHER", "reveal": "A ladybird-like Digimon. Close, but wrong monster franchise." },
+      { "name": "Smoochum", "answer": "B", "reveal": "A baby Pokémon that tests everything by touching it with its lips." },
+      { "name": "Paloma", "answer": "A", "reveal": "A Mexican highball of tequila and grapefruit soda." },
+      { "name": "Absinthe", "answer": "NEITHER", "reveal": "The anise-flavoured 'green fairy'. A spirit, not a cocktail." },
+      { "name": "Bellossom", "answer": "B", "reveal": "A flower Pokémon whose dance is said to summon the sun. Not a Bellini." }
+    ]
+  },
+  {
+    "id": 75,
+    "date": "2027-02-06",
+    "needsReview": true,
+    "categoryA": { "label": "Egyptian gods", "emoji": "𓂀" },
+    "categoryB": { "label": "Prescription medications", "emoji": "💊" },
+    "shortTitle": "Egyptian Gods vs Prescription Meds",
+    "packages": [
+      { "name": "Thoth", "answer": "A", "reveal": "Ibis-headed god of writing, wisdom and the moon." },
+      { "name": "Eliquis", "answer": "B", "reveal": "Apixaban, a blood thinner." },
+      { "name": "Excedrin", "answer": "NEITHER", "reveal": "An over-the-counter headache pill. No prescription needed." },
+      { "name": "Sekhmet", "answer": "A", "reveal": "Lioness-headed goddess of war, plague and healing." },
+      { "name": "Entresto", "answer": "B", "reveal": "Sacubitril and valsartan, used for heart failure." },
+      { "name": "Dupixent", "answer": "B", "reveal": "Dupilumab, for eczema and asthma. You've probably seen the ads." },
+      { "name": "Ishtar", "answer": "NEITHER", "reveal": "Mesopotamian goddess of love and war. Right era, wrong civilisation." }
+    ]
+  },
+  {
+    "id": 76,
+    "date": "2027-02-07",
+    "needsReview": true,
+    "categoryA": { "label": "Hat styles", "emoji": "🎩" },
+    "categoryB": { "label": "Pasta shapes", "emoji": "🍝" },
+    "shortTitle": "Hats vs Pasta Shapes",
+    "packages": [
+      { "name": "Deerstalker", "answer": "A", "reveal": "Sherlock Holmes's double-peaked hunting cap." },
+      { "name": "Bucatini", "answer": "B", "reveal": "Thick spaghetti with a hole running down the middle." },
+      { "name": "Tiara", "answer": "NEITHER", "reveal": "A jewelled headpiece. Worn on the head, but not a hat." },
+      { "name": "Homburg", "answer": "A", "reveal": "A stiff felt hat with a dented crown, named after the German spa town Bad Homburg." },
+      { "name": "Cappelletti", "answer": "B", "reveal": "Stuffed pasta whose name means 'little hats'. Still pasta." },
+      { "name": "Panettone", "answer": "NEITHER", "reveal": "Milan's tall, fruity Christmas bread. Italian, but not pasta." },
+      { "name": "Campanelle", "answer": "B", "reveal": "Ruffled cone-shaped pasta. The name means 'little bells'." }
+    ]
+  },
+  {
+    "id": 77,
+    "date": "2027-02-08",
+    "needsReview": true,
+    "categoryA": { "label": "Dances", "emoji": "💃" },
+    "categoryB": { "label": "Martial arts", "emoji": "🥋" },
+    "shortTitle": "Dances vs Martial Arts",
+    "packages": [
+      { "name": "Foxtrot", "answer": "A", "reveal": "A smooth ballroom dance. Also F in the NATO alphabet." },
+      { "name": "Krav Maga", "answer": "B", "reveal": "The no-nonsense self-defence system developed in Israel." },
+      { "name": "Kabaddi", "answer": "NEITHER", "reveal": "A South Asian contact team sport. Raiders chant 'kabaddi' on a single breath." },
+      { "name": "Sambo", "answer": "B", "reveal": "A Soviet-born martial art. One letter away from samba." },
+      { "name": "Bachata", "answer": "A", "reveal": "A hip-swaying partner dance from the Dominican Republic." },
+      { "name": "Parkour", "answer": "NEITHER", "reveal": "Free running over walls and rooftops. Athletic, but neither dance nor fighting." },
+      { "name": "Eskrima", "answer": "B", "reveal": "Filipino stick-and-blade fighting, also called Arnis or Kali." }
+    ]
+  },
+  {
+    "id": 78,
+    "date": "2027-02-09",
+    "needsReview": true,
+    "categoryA": { "label": "French pastries", "emoji": "🥐" },
+    "categoryB": { "label": "French philosophers", "emoji": "🤔" },
+    "shortTitle": "French Pastries vs Philosophers",
+    "packages": [
+      { "name": "Mille-feuille", "answer": "A", "reveal": "'A thousand leaves' of puff pastry and cream." },
+      { "name": "Simone de Beauvoir", "answer": "B", "reveal": "Existentialist philosopher and author of The Second Sex." },
+      { "name": "Apfelstrudel", "answer": "NEITHER", "reveal": "Paper-thin pastry rolled around spiced apple. Delicious, but Austrian." },
+      { "name": "Canelé", "answer": "A", "reveal": "A little Bordeaux cake with a caramelised crust and a custardy centre." },
+      { "name": "Leibniz", "answer": "NEITHER", "reveal": "A German philosopher, and a German butter biscuit. Wrong country both ways." },
+      { "name": "Jean-Paul Sartre", "answer": "B", "reveal": "'Hell is other people.' A breather." },
+      { "name": "Merleau-Ponty", "answer": "B", "reveal": "Maurice Merleau-Ponty, phenomenologist. Sounds like a pastry, isn't one." }
+    ]
+  },
+  {
+    "id": 79,
+    "date": "2027-02-10",
+    "needsReview": true,
+    "categoryA": { "label": "Named winds", "emoji": "🌬️" },
+    "categoryB": { "label": "Car models", "emoji": "🚗" },
+    "shortTitle": "Named Winds vs Car Models",
+    "packages": [
+      { "name": "Santa Ana", "answer": "A", "reveal": "Hot, dry winds that sweep into Southern California from the desert." },
+      { "name": "Tiguan", "answer": "B", "reveal": "A VW SUV. The name is a mash-up of the German words for tiger and iguana." },
+      { "name": "Kuroshio", "answer": "NEITHER", "reveal": "A warm Pacific ocean current off Japan. Right idea, wrong fluid." },
+      { "name": "Harmattan", "answer": "A", "reveal": "The dry, dusty Saharan wind that blows across West Africa." },
+      { "name": "Fat Boy", "answer": "NEITHER", "reveal": "A Harley-Davidson cruiser motorcycle. Two wheels, not four." },
+      { "name": "Cybertruck", "answer": "B", "reveal": "Tesla's stainless-steel wedge on wheels. A breather." },
+      { "name": "Williwaw", "answer": "A", "reveal": "A sudden, violent gust that drops off the mountains to the sea, from Alaska to Cape Horn." }
+    ]
+  },
+  {
+    "id": 80,
+    "date": "2027-02-11",
+    "needsReview": true,
+    "categoryA": { "label": "Broadway musicals", "emoji": "🎭" },
+    "categoryB": { "label": "Operas", "emoji": "🎼" },
+    "shortTitle": "Broadway Musicals vs Operas",
+    "packages": [
+      { "name": "Hadestown", "answer": "A", "reveal": "Orpheus and Eurydice, retold as a folk-jazz musical." },
+      { "name": "Madama Butterfly", "answer": "B", "reveal": "Puccini's tragedy set in Nagasaki." },
+      { "name": "Giselle", "answer": "NEITHER", "reveal": "A Romantic ballet. Music and drama, but nobody sings." },
+      { "name": "Pippin", "answer": "A", "reveal": "Stephen Schwartz's musical about the son of Charlemagne." },
+      { "name": "Wozzeck", "answer": "B", "reveal": "Alban Berg's atonal opera about a tormented soldier." },
+      { "name": "Wicked", "answer": "A", "reveal": "The untold story of the witches of Oz. A breather." },
+      { "name": "Carmina Burana", "answer": "NEITHER", "reveal": "Carl Orff's cantata, home of 'O Fortuna'. Sung, but not an opera." }
+    ]
+  },
+  {
+    "id": 81,
+    "date": "2027-02-12",
+    "needsReview": true,
+    "categoryA": { "label": "Anatomical terms", "emoji": "🫀" },
+    "categoryB": { "label": "Star Wars characters", "emoji": "🌌" },
+    "shortTitle": "Anatomy vs Star Wars",
+    "packages": [
+      { "name": "Uvula", "answer": "A", "reveal": "The dangly bit at the back of your throat." },
+      { "name": "Wicket", "answer": "B", "reveal": "The Ewok who befriends Leia on the forest moon of Endor." },
+      { "name": "Tantive IV", "answer": "NEITHER", "reveal": "Leia's blockade runner from the opening scene. A ship, not a character." },
+      { "name": "Philtrum", "answer": "A", "reveal": "The groove between your nose and upper lip." },
+      { "name": "Lobot", "answer": "B", "reveal": "Lando's bald aide in Cloud City, with a computer wrapped around his head." },
+      { "name": "Earlobe", "answer": "A", "reveal": "The soft bit at the bottom of your ear. A breather." },
+      { "name": "Thufir Hawat", "answer": "NEITHER", "reveal": "A Mentat from Dune. Desert planets, wrong saga." }
+    ]
+  },
+  {
+    "id": 82,
+    "date": "2027-02-13",
+    "needsReview": true,
+    "categoryA": { "label": "Dog breeds", "emoji": "🐕" },
+    "categoryB": { "label": "Dinosaurs", "emoji": "🦖" },
+    "shortTitle": "Dog Breeds vs Dinosaurs",
+    "packages": [
+      { "name": "Komondor", "answer": "A", "reveal": "A Hungarian guard dog whose white coat hangs in long cords, like a mop." },
+      { "name": "Iguanodon", "answer": "B", "reveal": "One of the first dinosaurs ever named, famous for its spiky thumbs." },
+      { "name": "Plesiosaurus", "answer": "NEITHER", "reveal": "A long-necked marine reptile. Swam in the dinosaur age but wasn't one." },
+      { "name": "Dhole", "answer": "NEITHER", "reveal": "An Asian wild dog. A canid, but not a breed." },
+      { "name": "Pachycephalosaurus", "answer": "B", "reveal": "The dinosaur with a thick bony dome on its head." },
+      { "name": "Bernese Mountain Dog", "answer": "A", "reveal": "Big, fluffy Swiss farm dog. A breather." },
+      { "name": "Irritator", "answer": "B", "reveal": "A Brazilian spinosaur, named for the irritation its plaster-doctored fossil caused." }
+    ]
+  },
+  {
+    "id": 83,
+    "date": "2027-02-14",
+    "needsReview": true,
+    "categoryA": { "label": "Perfumes", "emoji": "🌸" },
+    "categoryB": { "label": "Poisons", "emoji": "☠️" },
+    "shortTitle": "Perfumes vs Poisons",
+    "packages": [
+      { "name": "Chanel No. 5", "answer": "A", "reveal": "Marilyn Monroe's famous answer to what she wore to bed." },
+      { "name": "Strychnine", "answer": "B", "reveal": "A bitter alkaloid from the nux vomica tree. A mystery-novel favourite." },
+      { "name": "Bezoar", "answer": "NEITHER", "reveal": "A stomach stone once believed to cure poisoning. The antidote, not the poison." },
+      { "name": "Mitsouko", "answer": "A", "reveal": "A classic Guerlain chypre, named after the heroine of a French novel." },
+      { "name": "Aconite", "answer": "B", "reveal": "Also called wolfsbane or monkshood. Gorgeous purple flowers, lethal sap." },
+      { "name": "Cyanide", "answer": "B", "reveal": "The classic. Faint smell of bitter almonds. A breather." },
+      { "name": "Ambergris", "answer": "NEITHER", "reveal": "A waxy sperm-whale secretion used in perfume. An ingredient, not a perfume." }
+    ]
+  },
+  {
+    "id": 84,
+    "date": "2027-02-15",
+    "needsReview": true,
+    "categoryA": { "label": "Romantic comedies", "emoji": "💕" },
+    "categoryB": { "label": "Horror films", "emoji": "🔪" },
+    "shortTitle": "Rom-Coms vs Horror Films",
+    "packages": [
+      { "name": "When Harry Met Sally...", "answer": "A", "reveal": "Billy Crystal, Meg Ryan, and one very famous deli scene." },
+      { "name": "Hereditary", "answer": "B", "reveal": "Ari Aster's family nightmare starring Toni Collette." },
+      { "name": "The Notebook", "answer": "NEITHER", "reveal": "A weepy romantic drama. Plenty of love, not many laughs." },
+      { "name": "Smile", "answer": "B", "reveal": "A horror film about a curse passed on through a very creepy grin." },
+      { "name": "The Big Sick", "answer": "A", "reveal": "Kumail Nanjiani's rom-com, based on how he met his wife." },
+      { "name": "Casper", "answer": "NEITHER", "reveal": "A family film about a friendly ghost. Spooky, never scary." },
+      { "name": "Ready or Not", "answer": "B", "reveal": "A bride's wedding night turns into a deadly game of hide-and-seek. Horror, not rom-com." }
+    ]
+  },
+  {
+    "id": 85,
+    "date": "2027-02-16",
+    "needsReview": true,
+    "categoryA": { "label": "Composers", "emoji": "🎻" },
+    "categoryB": { "label": "Pasta shapes", "emoji": "🍜" },
+    "shortTitle": "Composers vs Pasta Shapes",
+    "packages": [
+      { "name": "Rossini", "answer": "A", "reveal": "Wrote The Barber of Seville and the William Tell Overture." },
+      { "name": "Linguine", "answer": "B", "reveal": "Flat, narrow ribbons. The name means 'little tongues'." },
+      { "name": "Stradivari", "answer": "NEITHER", "reveal": "Antonio Stradivari made violins, not the music played on them." },
+      { "name": "Paganini", "answer": "A", "reveal": "Virtuoso violinist and composer of the 24 Caprices." },
+      { "name": "Garganelli", "answer": "B", "reveal": "Ridged egg-pasta tubes rolled from little squares, from Emilia-Romagna." },
+      { "name": "Grissini", "answer": "NEITHER", "reveal": "Crunchy Italian breadsticks. Ends in -ini, still not pasta." },
+      { "name": "Albinoni", "answer": "A", "reveal": "Tomaso Albinoni, a Venetian Baroque composer. Sounds edible, isn't." }
+    ]
+  },
+  {
+    "id": 86,
+    "date": "2027-02-17",
+    "needsReview": true,
+    "categoryA": { "label": "Sushi types", "emoji": "🍣" },
+    "categoryB": { "label": "Japanese car models", "emoji": "🚙" },
+    "shortTitle": "Sushi vs Japanese Cars",
+    "packages": [
+      { "name": "Nigiri", "answer": "A", "reveal": "A hand-pressed mound of rice topped with fish." },
+      { "name": "Prius", "answer": "B", "reveal": "Toyota's hybrid pioneer." },
+      { "name": "Sashimi", "answer": "NEITHER", "reveal": "Sliced raw fish with no rice. So it's not sushi." },
+      { "name": "Mirai", "answer": "B", "reveal": "Toyota's hydrogen fuel-cell car. 'Mirai' means future." },
+      { "name": "Kona", "answer": "NEITHER", "reveal": "A Hyundai SUV. Korean, not Japanese." },
+      { "name": "California roll", "answer": "A", "reveal": "Inside-out roll with crab and avocado. A breather." },
+      { "name": "Kizashi", "answer": "B", "reveal": "A Suzuki sedan. The name means 'a sign of great things to come'." }
+    ]
+  },
+  {
+    "id": 87,
+    "date": "2027-02-18",
+    "needsReview": true,
+    "categoryA": { "label": "Mushroom species", "emoji": "🍄" },
+    "categoryB": { "label": "Super Mario characters", "emoji": "🎮" },
+    "shortTitle": "Mushrooms vs Mario Characters",
+    "packages": [
+      { "name": "Enoki", "answer": "A", "reveal": "Long, skinny white mushrooms. A hot-pot staple." },
+      { "name": "Rosalina", "answer": "B", "reveal": "The cosmic princess from Super Mario Galaxy." },
+      { "name": "Super Mushroom", "answer": "NEITHER", "reveal": "A power-up item, not a character. And definitely not a species." },
+      { "name": "Giant puffball", "answer": "A", "reveal": "A football-sized white fungus that bursts into spores when it's ripe." },
+      { "name": "Lichen", "answer": "NEITHER", "reveal": "A partnership between a fungus and an alga. Not a mushroom." },
+      { "name": "Death cap", "answer": "A", "reveal": "Amanita phalloides, behind most fatal mushroom poisonings. A breather." },
+      { "name": "Toadsworth", "answer": "B", "reveal": "Princess Peach's elderly, fretful mushroom steward." }
+    ]
+  },
+  {
+    "id": 88,
+    "date": "2027-02-19",
+    "needsReview": true,
+    "categoryA": { "label": "Real pirates", "emoji": "🏴‍☠️" },
+    "categoryB": { "label": "Fictional pirates", "emoji": "📖" },
+    "shortTitle": "Real vs Fictional Pirates",
+    "packages": [
+      { "name": "Blackbeard", "answer": "A", "reveal": "Edward Teach, who terrorised the Caribbean and the Carolinas." },
+      { "name": "Long John Silver", "answer": "B", "reveal": "The one-legged cook from Treasure Island." },
+      { "name": "Captain Ahab", "answer": "NEITHER", "reveal": "Moby-Dick's obsessed captain. Fictional, but a whaler, not a pirate." },
+      { "name": "Ching Shih", "answer": "A", "reveal": "Commanded a huge pirate fleet in the South China Sea, then retired on her own terms." },
+      { "name": "Red Rackham", "answer": "B", "reveal": "Tintin's fictional pirate. The real one was Calico Jack Rackham." },
+      { "name": "Captain Cook", "answer": "NEITHER", "reveal": "James Cook, Royal Navy explorer. Real, but not a pirate. You're thinking of Hook." },
+      { "name": "Dread Pirate Roberts", "answer": "B", "reveal": "The Princess Bride's title, passed from man to man. Fictional." }
+    ]
+  },
+  {
+    "id": 89,
+    "date": "2027-02-20",
+    "needsReview": true,
+    "categoryA": { "label": "Historical dances", "emoji": "🕺" },
+    "categoryB": { "label": "Historical diseases", "emoji": "🦠" },
+    "shortTitle": "Old Dances vs Old Diseases",
+    "packages": [
+      { "name": "Polonaise", "answer": "A", "reveal": "A stately Polish processional dance, beloved of Chopin." },
+      { "name": "Scurvy", "answer": "B", "reveal": "Vitamin C deficiency, the bane of long sea voyages." },
+      { "name": "Sackbut", "answer": "NEITHER", "reveal": "A Renaissance trombone. Sounds like an ailment, plays like a horn." },
+      { "name": "Pavane", "answer": "A", "reveal": "A slow, stately processional dance of the Renaissance court." },
+      { "name": "Trepanning", "answer": "NEITHER", "reveal": "Drilling a hole in the skull. An ancient treatment, not a disease." },
+      { "name": "Smallpox", "answer": "B", "reveal": "Declared eradicated in 1980, the only human disease wiped out so far." },
+      { "name": "Quinsy", "answer": "B", "reveal": "An old name for a pus-filled abscess beside the tonsils. Not a dance." }
+    ]
+  },
+  {
+    "id": 90,
+    "date": "2027-02-21",
+    "needsReview": true,
+    "categoryA": { "label": "Programming languages", "emoji": "💻" },
+    "categoryB": { "label": "Snakes", "emoji": "🐍" },
+    "shortTitle": "Programming Languages vs Snakes",
+    "packages": [
+      { "name": "Fortran", "answer": "A", "reveal": "One of the oldest high-level languages, born at IBM in the 1950s." },
+      { "name": "Black mamba", "answer": "B", "reveal": "A fast, highly venomous African snake." },
+      { "name": "Linux", "answer": "NEITHER", "reveal": "An operating system kernel. Written in a language, not one itself." },
+      { "name": "Clojure", "answer": "A", "reveal": "A modern Lisp that runs on the Java Virtual Machine." },
+      { "name": "Slow worm", "answer": "NEITHER", "reveal": "A legless lizard. It blinks and has ear holes, so it's not a snake." },
+      { "name": "Rattlesnake", "answer": "B", "reveal": "Shake, rattle and stay well back. A breather." },
+      { "name": "Taipan", "answer": "B", "reveal": "An Australian snake with some of the most potent venom on Earth." }
+    ]
+  },
+  {
+    "id": 91,
+    "date": "2027-02-22",
+    "needsReview": true,
+    "categoryA": { "label": "Coffee drinks", "emoji": "☕" },
+    "categoryB": { "label": "Harry Potter characters", "emoji": "⚡" },
+    "shortTitle": "Coffee Drinks vs Harry Potter",
+    "packages": [
+      { "name": "Flat white", "answer": "A", "reveal": "Espresso with velvety microfoam, claimed by both Australia and New Zealand." },
+      { "name": "Griphook", "answer": "B", "reveal": "The goblin who helped break into Gringotts, for a price." },
+      { "name": "Arabica", "answer": "NEITHER", "reveal": "A coffee species. The bean, not the drink." },
+      { "name": "Cortado", "answer": "A", "reveal": "Espresso 'cut' with a splash of warm milk." },
+      { "name": "Bathilda Bagshot", "answer": "B", "reveal": "Author of A History of Magic and a resident of Godric's Hollow." },
+      { "name": "Rooibos", "answer": "NEITHER", "reveal": "A caffeine-free South African herbal tea. No coffee, no wand." },
+      { "name": "Marocchino", "answer": "A", "reveal": "Italian espresso with cocoa and milk foam, served in a small glass." }
+    ]
+  },
+  {
+    "id": 92,
+    "date": "2027-02-23",
+    "needsReview": true,
+    "categoryA": { "label": "X-Men", "emoji": "❌" },
+    "categoryB": { "label": "Justice League", "emoji": "🦸" },
+    "shortTitle": "X-Men vs Justice League",
+    "packages": [
+      { "name": "Nightcrawler", "answer": "A", "reveal": "Blue, teleporting, with a tail. An X-Men favourite." },
+      { "name": "Martian Manhunter", "answer": "B", "reveal": "J'onn J'onzz, a founding Justice League member from Mars." },
+      { "name": "Hawkeye", "answer": "NEITHER", "reveal": "An Avenger with a bow. Marvel, but not an X-Man." },
+      { "name": "Jubilee", "answer": "A", "reveal": "Fireworks from her fingertips. Wolverine's teenage sidekick." },
+      { "name": "Black Canary", "answer": "B", "reveal": "Dinah Lance, martial artist with a sonic scream and a longtime Leaguer." },
+      { "name": "Mister Fantastic", "answer": "NEITHER", "reveal": "Reed Richards of the Fantastic Four. Stretchy, but on neither team." },
+      { "name": "Dazzler", "answer": "A", "reveal": "Alison Blaire, a mutant pop star who turns sound into light." }
+    ]
+  },
+  {
+    "id": 93,
+    "date": "2027-02-24",
+    "needsReview": true,
+    "categoryA": { "label": "Exotic fruits", "emoji": "🥭" },
+    "categoryB": { "label": "Star Wars planets", "emoji": "🪐" },
+    "shortTitle": "Exotic Fruits vs Star Wars Planets",
+    "packages": [
+      { "name": "Mangosteen", "answer": "A", "reveal": "The purple 'queen of fruits' from Southeast Asia." },
+      { "name": "Dagobah", "answer": "B", "reveal": "Yoda's swampy hideout. Do or do not." },
+      { "name": "Bajor", "answer": "NEITHER", "reveal": "A planet from Star Trek: Deep Space Nine. Wrong franchise." },
+      { "name": "Rambutan", "answer": "A", "reveal": "The hairy red cousin of the lychee. 'Rambut' means hair in Malay." },
+      { "name": "Felucia", "answer": "B", "reveal": "A lurid jungle planet of giant fungi, seen in Revenge of the Sith." },
+      { "name": "Kohlrabi", "answer": "NEITHER", "reveal": "A bulbous member of the cabbage family. A vegetable, not an exotic fruit." },
+      { "name": "Jabuticaba", "answer": "A", "reveal": "A Brazilian grape-like fruit that grows straight out of the tree trunk." }
+    ]
+  },
+  {
+    "id": 94,
+    "date": "2027-02-25",
+    "needsReview": true,
+    "categoryA": { "label": "Famous trains", "emoji": "🚂" },
+    "categoryB": { "label": "Famous ships", "emoji": "🚢" },
+    "shortTitle": "Famous Trains vs Famous Ships",
+    "packages": [
+      { "name": "Flying Scotsman", "answer": "A", "reveal": "The celebrated steam locomotive of the London–Edinburgh line." },
+      { "name": "Cutty Sark", "answer": "B", "reveal": "A tea clipper, now on display in Greenwich. Also a whisky." },
+      { "name": "Thrust SSC", "answer": "NEITHER", "reveal": "The jet-powered car that broke the sound barrier on land. No rails, no hull." },
+      { "name": "Mallard", "answer": "A", "reveal": "Holds the world speed record for steam locomotives." },
+      { "name": "Fram", "answer": "B", "reveal": "The polar ship used by both Nansen and Amundsen." },
+      { "name": "Spirit of St. Louis", "answer": "NEITHER", "reveal": "Lindbergh's plane. Famous transport, wrong element." },
+      { "name": "The Ghan", "answer": "A", "reveal": "Adelaide-to-Darwin train, named after the Afghan cameleers of the outback." }
+    ]
+  },
+  {
+    "id": 95,
+    "date": "2027-02-26",
+    "needsReview": true,
+    "categoryA": { "label": "Winter Olympic events", "emoji": "⛷️" },
+    "categoryB": { "label": "Summer Olympic events", "emoji": "🏊" },
+    "shortTitle": "Winter vs Summer Olympics",
+    "packages": [
+      { "name": "Ski jumping", "answer": "A", "reveal": "Fly off a giant ramp and try to land like nothing happened." },
+      { "name": "Dressage", "answer": "B", "reveal": "Equestrian 'horse ballet'. A summer event." },
+      { "name": "Netball", "answer": "NEITHER", "reveal": "Huge across the Commonwealth, but never an Olympic sport." },
+      { "name": "Luge", "answer": "A", "reveal": "Feet-first down an ice track on a tiny sled." },
+      { "name": "Ringette", "answer": "NEITHER", "reveal": "A Canadian ice sport played with a rubber ring. Never on the Olympic programme." },
+      { "name": "Bobsleigh", "answer": "A", "reveal": "A crew in a sled hurtling down an ice track. A breather." },
+      { "name": "Madison", "answer": "B", "reveal": "A track-cycling relay where riders hand-sling their partners into the race." }
+    ]
+  },
+  {
+    "id": 96,
+    "date": "2027-02-27",
+    "needsReview": true,
+    "categoryA": { "label": "Norse mythology", "emoji": "🪓" },
+    "categoryB": { "label": "Greek mythology", "emoji": "🏛️" },
+    "shortTitle": "Norse vs Greek Mythology",
+    "packages": [
+      { "name": "Valhalla", "answer": "A", "reveal": "Odin's hall, where slain warriors feast until Ragnarök." },
+      { "name": "Pandora", "answer": "B", "reveal": "Opened the jar (not a box) that released the world's evils." },
+      { "name": "Väinämöinen", "answer": "NEITHER", "reveal": "The wise old bard of Finland's Kalevala. Nordic, not Norse." },
+      { "name": "Ratatoskr", "answer": "A", "reveal": "A squirrel who runs up and down the world tree carrying insults." },
+      { "name": "Charybdis", "answer": "B", "reveal": "The ship-swallowing whirlpool opposite Scylla in the Odyssey." },
+      { "name": "Romulus", "answer": "NEITHER", "reveal": "The legendary founder of Rome. Roman, not Greek." },
+      { "name": "Ladon", "answer": "B", "reveal": "The dragon guarding the golden apples of the Hesperides." }
+    ]
+  },
+  {
+    "id": 97,
+    "date": "2027-02-28",
+    "needsReview": true,
+    "categoryA": { "label": "Grains & seeds", "emoji": "🌾" },
+    "categoryB": { "label": "Prescription medications", "emoji": "💉" },
+    "shortTitle": "Grains & Seeds vs Prescription Meds",
+    "packages": [
+      { "name": "Quinoa", "answer": "A", "reveal": "The Andean seed that took over every grain bowl." },
+      { "name": "Depakote", "answer": "B", "reveal": "Divalproex, for seizures, bipolar mania and migraine prevention." },
+      { "name": "Dramamine", "answer": "NEITHER", "reveal": "Over-the-counter motion-sickness pills. No prescription needed." },
+      { "name": "Fonio", "answer": "A", "reveal": "A tiny, fast-growing West African grain, farmed for thousands of years." },
+      { "name": "Enbrel", "answer": "B", "reveal": "Etanercept, an injectable for rheumatoid arthritis and psoriasis." },
+      { "name": "Tapioca", "answer": "NEITHER", "reveal": "Starch from cassava root. Pearls, yes. Seeds, no." },
+      { "name": "Einkorn", "answer": "A", "reveal": "An ancient wheat. The name is German for 'one grain'." }
+    ]
+  }
+]

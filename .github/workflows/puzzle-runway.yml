@@ -1,0 +1,34 @@
+name: Puzzle runway
+
+# The game itself needs no job to roll over: every browser picks the puzzle for
+# the current America/Los_Angeles date, so a new one appears at 12:00 AM PT.
+# This job only makes sure the schedule never runs dry. It runs just after
+# midnight PST (08:05 UTC; 1:05 AM during PDT) and fails, which emails the repo
+# owner, when fewer than 30 days of puzzles are left or any puzzle file is invalid.
+
+on:
+  schedule:
+    - cron: "5 8 * * *"
+  push:
+    paths:
+      - "src/puzzles/**"
+      - "scripts/validate-puzzles.mjs"
+  pull_request:
+    paths:
+      - "src/puzzles/**"
+      - "scripts/validate-puzzles.mjs"
+  workflow_dispatch:
+
+jobs:
+  runway:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Validate puzzles and require 30 days of runway
+        run: npm run check:runway
+      - run: npm run test:coverage

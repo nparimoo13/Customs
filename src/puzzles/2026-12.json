@@ -1,0 +1,529 @@
+[
+  {
+    "id": 8,
+    "date": "2026-12-01",
+    "needsReview": true,
+    "categoryA": { "label": "Star Wars characters", "emoji": "⚔️" },
+    "categoryB": { "label": "Star Trek characters", "emoji": "🖖" },
+    "shortTitle": "Star Wars vs Star Trek",
+    "packages": [
+      { "name": "Lando Calrissian", "answer": "A", "reveal": "Smooth-talking administrator of Cloud City." },
+      { "name": "Geordi La Forge", "answer": "B", "reveal": "Chief engineer of the Enterprise-D, famous for his VISOR." },
+      { "name": "Gaius Baltar", "answer": "NEITHER", "reveal": "Battlestar Galactica's scheming scientist. Wrong fleet, officer." },
+      { "name": "Mon Mothma", "answer": "A", "reveal": "Senator turned leader of the Rebel Alliance." },
+      { "name": "Malcolm Reynolds", "answer": "NEITHER", "reveal": "Captain of Serenity in Firefly. Browncoats need not apply." },
+      { "name": "Darth Maul", "answer": "A", "reveal": "Red face, horns, double-bladed lightsaber. A breather." },
+      { "name": "Kira Nerys", "answer": "B", "reveal": "Bajoran resistance fighter turned officer on Deep Space Nine." }
+    ]
+  },
+  {
+    "id": 9,
+    "date": "2026-12-02",
+    "needsReview": true,
+    "categoryA": { "label": "Cheeses", "emoji": "🧀" },
+    "categoryB": { "label": "Fabrics", "emoji": "🧵" },
+    "shortTitle": "Cheeses vs Fabrics",
+    "packages": [
+      { "name": "Seersucker", "answer": "B", "reveal": "Puckered cotton. The name comes from Persian for 'milk and sugar'." },
+      { "name": "Wensleydale", "answer": "A", "reveal": "Crumbly Yorkshire cheese — Wallace's favourite." },
+      { "name": "Kefir", "answer": "NEITHER", "reveal": "A fermented milk drink. Dairy, yes; cheese, no." },
+      { "name": "Chambray", "answer": "B", "reveal": "Lightweight cotton named after Cambrai in northern France." },
+      { "name": "Vellum", "answer": "NEITHER", "reveal": "Fine calfskin parchment for manuscripts. Sounds like velvet; isn't cloth." },
+      { "name": "Halloumi", "answer": "A", "reveal": "The squeaky Cypriot grilling cheese. A breather." },
+      { "name": "Cheesecloth", "answer": "B", "reveal": "Loose cotton gauze used to strain curds. It's a fabric, officer." }
+    ]
+  },
+  {
+    "id": 10,
+    "date": "2026-12-03",
+    "needsReview": true,
+    "categoryA": { "label": "Cloud types", "emoji": "☁️" },
+    "categoryB": { "label": "Harry Potter spells", "emoji": "🪄" },
+    "shortTitle": "Clouds vs Harry Potter Spells",
+    "packages": [
+      { "name": "Cumulonimbus", "answer": "A", "reveal": "The towering thundercloud, anvil top and all." },
+      { "name": "Riddikulus", "answer": "B", "reveal": "Turns a boggart into something funny." },
+      { "name": "Nimbus 2000", "answer": "NEITHER", "reveal": "Harry's first broomstick. Named like a cloud, flies like a dream." },
+      { "name": "Altostratus", "answer": "A", "reveal": "A grey mid-level sheet; the sun looks like it's behind frosted glass." },
+      { "name": "Haboob", "answer": "NEITHER", "reveal": "A desert dust storm. A dramatic sky, but not a cloud type." },
+      { "name": "Petrificus Totalus", "answer": "B", "reveal": "The full Body-Bind Curse. Poor Neville." },
+      { "name": "Meteolojinx Recanto", "answer": "B", "reveal": "Canon! Arthur Weasley's suggested fix for a Ministry office where it's raining indoors." }
+    ]
+  },
+  {
+    "id": 11,
+    "date": "2026-12-04",
+    "needsReview": true,
+    "categoryA": { "label": "Marvel characters", "emoji": "🛡️" },
+    "categoryB": { "label": "DC characters", "emoji": "🦇" },
+    "shortTitle": "Marvel vs DC",
+    "packages": [
+      { "name": "Squirrel Girl", "answer": "A", "reveal": "Marvel's nut-powered hero, who beat Doctor Doom in her very first story." },
+      { "name": "Booster Gold", "answer": "B", "reveal": "A glory-hound hero from the future. DC through and through." },
+      { "name": "Invincible", "answer": "NEITHER", "reveal": "Robert Kirkman's hero from Image Comics. Neither of the big two." },
+      { "name": "Mister Miracle", "answer": "B", "reveal": "Jack Kirby's escape-artist New God, over at DC." },
+      { "name": "Hellboy", "answer": "NEITHER", "reveal": "Mike Mignola's demon detective, published by Dark Horse." },
+      { "name": "Ant-Man", "answer": "A", "reveal": "Shrinks, grows, talks to ants. A breather." },
+      { "name": "Shazam", "answer": "B", "reveal": "Began at Fawcett as 'Captain Marvel'. Now firmly DC." }
+    ]
+  },
+  {
+    "id": 12,
+    "date": "2026-12-05",
+    "needsReview": true,
+    "categoryA": { "label": "Programming languages", "emoji": "💻" },
+    "categoryB": { "label": "Pokémon", "emoji": "⚡" },
+    "shortTitle": "Programming Languages vs Pokémon",
+    "packages": [
+      { "name": "Haskell", "answer": "A", "reveal": "Purely functional, named after logician Haskell Curry." },
+      { "name": "Charmander", "answer": "B", "reveal": "The fire lizard with a flame on its tail. Not a compiler." },
+      { "name": "Patamon", "answer": "NEITHER", "reveal": "A Digimon — TK's winged partner in Digimon Adventure. Wrong monsters." },
+      { "name": "Kakuna", "answer": "B", "reveal": "Weedle's cocoon form. Barely moves, still a Pokémon." },
+      { "name": "Django", "answer": "NEITHER", "reveal": "A Python web framework, not a language. The D is silent." },
+      { "name": "Jigglypuff", "answer": "B", "reveal": "Sings everyone to sleep, then gets furious. A breather." },
+      { "name": "Elixir", "answer": "A", "reveal": "A real language that runs on Erlang's virtual machine. In Pokémon it's an item, not a creature." }
+    ]
+  },
+  {
+    "id": 13,
+    "date": "2026-12-06",
+    "needsReview": true,
+    "categoryA": { "label": "Musical tempo markings", "emoji": "🎼" },
+    "categoryB": { "label": "Pasta shapes", "emoji": "🍝" },
+    "shortTitle": "Tempo Markings vs Pasta",
+    "packages": [
+      { "name": "Adagio", "answer": "A", "reveal": "Slow and at ease." },
+      { "name": "Tagliatelle", "answer": "B", "reveal": "Long, flat egg ribbons from Emilia-Romagna." },
+      { "name": "Crescendo", "answer": "NEITHER", "reveal": "Gradually getting louder. That's dynamics, not tempo." },
+      { "name": "Larghetto", "answer": "A", "reveal": "Slow, but a little less slow than largo." },
+      { "name": "Pizzicato", "answer": "NEITHER", "reveal": "Plucking the strings instead of bowing. A technique, not a tempo." },
+      { "name": "Prestissimo", "answer": "A", "reveal": "As fast as possible. Hold on to your bow." },
+      { "name": "Mafaldine", "answer": "B", "reveal": "Ruffle-edged ribbons named after Princess Mafalda of Savoy." }
+    ]
+  },
+  {
+    "id": 14,
+    "date": "2026-12-07",
+    "needsReview": true,
+    "categoryA": { "label": "National capitals", "emoji": "🏛️" },
+    "categoryB": { "label": "Star Wars planets", "emoji": "🪐" },
+    "shortTitle": "Capitals vs Star Wars Planets",
+    "packages": [
+      { "name": "Ouagadougou", "answer": "A", "reveal": "Capital of Burkina Faso. Fun to say, very real." },
+      { "name": "Mustafar", "answer": "B", "reveal": "The lava planet where Anakin and Obi-Wan duel." },
+      { "name": "Arrakis", "answer": "NEITHER", "reveal": "The desert planet of Dune. Sandy, but the wrong saga." },
+      { "name": "Ngerulmud", "answer": "A", "reveal": "Capital of Palau. Sounds like a moon of Endor, doesn't it?" },
+      { "name": "Utapau", "answer": "B", "reveal": "Sinkhole planet where Obi-Wan finally defeats General Grievous." },
+      { "name": "Kathmandu", "answer": "A", "reveal": "Capital of Nepal, in the Himalayan foothills. A breather." },
+      { "name": "Trantor", "answer": "NEITHER", "reveal": "Isaac Asimov's planet-wide city from Foundation. Wrong galaxy." }
+    ]
+  },
+  {
+    "id": 15,
+    "date": "2026-12-08",
+    "needsReview": true,
+    "categoryA": { "label": "Bones of the human body", "emoji": "🦴" },
+    "categoryB": { "label": "Dinosaurs", "emoji": "🦕" },
+    "shortTitle": "Bones vs Dinosaurs",
+    "packages": [
+      { "name": "Clavicle", "answer": "A", "reveal": "The collarbone." },
+      { "name": "Spinosaurus", "answer": "B", "reveal": "The sail-backed, fish-eating giant from Jurassic Park III." },
+      { "name": "Meniscus", "answer": "NEITHER", "reveal": "Knee cartilage. Tears easily, isn't a bone." },
+      { "name": "Hyoid", "answer": "A", "reveal": "The U-shaped bone in your neck that doesn't touch any other bone." },
+      { "name": "Mosasaurus", "answer": "NEITHER", "reveal": "The giant from Jurassic World's lagoon — a marine reptile, not a dinosaur." },
+      { "name": "Sternum", "answer": "A", "reveal": "The breastbone. A breather." },
+      { "name": "Coelophysis", "answer": "B", "reveal": "A slender early dinosaur from the Triassic — New Mexico's state fossil." }
+    ]
+  },
+  {
+    "id": 16,
+    "date": "2026-12-09",
+    "needsReview": true,
+    "categoryA": { "label": "Ballet terms", "emoji": "🩰" },
+    "categoryB": { "label": "Fencing terms", "emoji": "🤺" },
+    "shortTitle": "Ballet vs Fencing",
+    "packages": [
+      { "name": "Plié", "answer": "A", "reveal": "A smooth bend of the knees. Every ballet class starts here." },
+      { "name": "Touché", "answer": "B", "reveal": "Said when you've been hit. Fencers mean it literally." },
+      { "name": "Piaffe", "answer": "NEITHER", "reveal": "A dressage move: trotting on the spot. Horses, not ballerinas." },
+      { "name": "Entrechat", "answer": "A", "reveal": "A jump where the dancer rapidly criss-crosses their legs in the air." },
+      { "name": "En garde", "answer": "B", "reveal": "The ready stance, and the referee's call that starts each bout." },
+      { "name": "Mise en place", "answer": "NEITHER", "reveal": "Chef-speak for 'everything in its place'. A breather." },
+      { "name": "Balestra", "answer": "B", "reveal": "A short forward hop, usually launching straight into a lunge." }
+    ]
+  },
+  {
+    "id": 17,
+    "date": "2026-12-10",
+    "needsReview": true,
+    "categoryA": { "label": "Car models", "emoji": "🚗" },
+    "categoryB": { "label": "Prescription medications", "emoji": "💊" },
+    "shortTitle": "Car Models vs Prescription Meds",
+    "packages": [
+      { "name": "Elantra", "answer": "A", "reveal": "Hyundai's compact sedan." },
+      { "name": "Abilify", "answer": "B", "reveal": "Aripiprazole, an atypical antipsychotic." },
+      { "name": "Aleve", "answer": "NEITHER", "reveal": "Naproxen sold over the counter. No prescription needed." },
+      { "name": "Segway", "answer": "NEITHER", "reveal": "The self-balancing two-wheeler. A vehicle, sure, but not a car." },
+      { "name": "Arimidex", "answer": "B", "reveal": "Anastrozole, used to treat breast cancer." },
+      { "name": "Outback", "answer": "A", "reveal": "Subaru's lifted wagon, named after the Australian interior. A breather." },
+      { "name": "Benicar", "answer": "B", "reveal": "Olmesartan for blood pressure — despite having 'car' right in the name." }
+    ]
+  },
+  {
+    "id": 18,
+    "date": "2026-12-11",
+    "needsReview": true,
+    "categoryA": { "label": "Pixar films", "emoji": "💡" },
+    "categoryB": { "label": "DreamWorks Animation films", "emoji": "🌙" },
+    "shortTitle": "Pixar vs DreamWorks",
+    "packages": [
+      { "name": "Ratatouille", "answer": "A", "reveal": "A rat who cooks in Paris. Pure Pixar." },
+      { "name": "Kung Fu Panda", "answer": "B", "reveal": "Po, the Dragon Warrior. Skadoosh." },
+      { "name": "Despicable Me", "answer": "NEITHER", "reveal": "Illumination — the Minions people. Neither studio." },
+      { "name": "Onward", "answer": "A", "reveal": "Two elf brothers try to bring back their dad for one day." },
+      { "name": "Monsters vs. Aliens", "answer": "B", "reveal": "DreamWorks. Pixar's monsters are the ones in Monsters, Inc." },
+      { "name": "Shrek", "answer": "B", "reveal": "The ogre who started it all for DreamWorks. A breather." },
+      { "name": "Robots", "answer": "NEITHER", "reveal": "Blue Sky Studios, the Ice Age crew. Neither Pixar nor DreamWorks." }
+    ]
+  },
+  {
+    "id": 19,
+    "date": "2026-12-12",
+    "needsReview": true,
+    "categoryA": { "label": "Gemstones", "emoji": "💎" },
+    "categoryB": { "label": "Harry Potter characters", "emoji": "🧙" },
+    "shortTitle": "Gemstones vs Harry Potter",
+    "packages": [
+      { "name": "Aquamarine", "answer": "A", "reveal": "Sea-blue beryl. Emerald's calmer cousin." },
+      { "name": "Pomona Sprout", "answer": "B", "reveal": "Hogwarts' Herbology professor and Head of Hufflepuff." },
+      { "name": "Philosopher's Stone", "answer": "NEITHER", "reveal": "Nicolas Flamel's elixir-maker. An object — not a character, not a gem." },
+      { "name": "Tanzanite", "answer": "A", "reveal": "A blue-violet gem found only in Tanzania, near Mount Kilimanjaro." },
+      { "name": "Xenophilius Lovegood", "answer": "B", "reveal": "Luna's dad, editor of The Quibbler." },
+      { "name": "Garnet", "answer": "A", "reveal": "The deep red January birthstone. A breather." },
+      { "name": "Geode", "answer": "NEITHER", "reveal": "A hollow rock lined with crystals. Pretty inside, but a rock, not a gemstone." }
+    ]
+  },
+  {
+    "id": 20,
+    "date": "2026-12-13",
+    "needsReview": true,
+    "categoryA": { "label": "Chess openings", "emoji": "♟️" },
+    "categoryB": { "label": "Cocktails", "emoji": "🍸" },
+    "shortTitle": "Chess Openings vs Cocktails",
+    "packages": [
+      { "name": "Sicilian Defence", "answer": "A", "reveal": "Black answers 1.e4 with c5. Sharp, popular, endlessly analysed." },
+      { "name": "Sazerac", "answer": "B", "reveal": "New Orleans' classic: rye, bitters, and an absinthe-rinsed glass." },
+      { "name": "Zugzwang", "answer": "NEITHER", "reveal": "When any move you make worsens your position. A situation, not an opening." },
+      { "name": "Fried Liver Attack", "answer": "A", "reveal": "Real opening: an aggressive line of the Two Knights Defence." },
+      { "name": "Monkey Gland", "answer": "B", "reveal": "Gin, orange, grenadine and absinthe — named after a bizarre rejuvenation surgery." },
+      { "name": "Limoncello", "answer": "NEITHER", "reveal": "An Italian lemon liqueur. One ingredient, not a cocktail. A breather." },
+      { "name": "Hippopotamus Defence", "answer": "A", "reveal": "A real (and rather sluggish) chess setup. Not a tiki drink." }
+    ]
+  },
+  {
+    "id": 21,
+    "date": "2026-12-14",
+    "needsReview": true,
+    "categoryA": { "label": "Figure skating jumps", "emoji": "⛸️" },
+    "categoryB": { "label": "Skateboarding tricks", "emoji": "🛹" },
+    "shortTitle": "Skating Jumps vs Skateboard Tricks",
+    "packages": [
+      { "name": "Toe loop", "answer": "A", "reveal": "A toe-pick-assisted jump off the back outside edge." },
+      { "name": "Kickflip", "answer": "B", "reveal": "Flick the board so it spins under your feet, then land on it." },
+      { "name": "Tailwhip", "answer": "NEITHER", "reveal": "A BMX and scooter trick: the frame spins around the handlebars." },
+      { "name": "Salchow", "answer": "A", "reveal": "Named after Swedish skater Ulrich Salchow." },
+      { "name": "Boneless", "answer": "B", "reveal": "Grab the board, plant a foot, jump. Old-school skate trick." },
+      { "name": "Axel", "answer": "A", "reveal": "The only jump with a forward takeoff — hence the extra half-turn. A breather." },
+      { "name": "Biellmann", "answer": "NEITHER", "reveal": "A figure skating spin, not a jump: the skater pulls a foot up behind the head." }
+    ]
+  },
+  {
+    "id": 22,
+    "date": "2026-12-15",
+    "needsReview": true,
+    "categoryA": { "label": "Minerals", "emoji": "🪨" },
+    "categoryB": { "label": "Prescription medications", "emoji": "💉" },
+    "shortTitle": "Minerals vs Prescription Meds",
+    "packages": [
+      { "name": "Pyrite", "answer": "A", "reveal": "Fool's gold. Iron sulfide that grows in near-perfect cubes." },
+      { "name": "Aricept", "answer": "B", "reveal": "Donepezil, used for Alzheimer's disease." },
+      { "name": "Granite", "answer": "NEITHER", "reveal": "A rock made of several minerals — not a mineral itself." },
+      { "name": "Apatite", "answer": "A", "reveal": "The mineral family behind your teeth and bones. Sounds like 'appetite'." },
+      { "name": "Biktarvy", "answer": "B", "reveal": "A once-daily HIV treatment combining three antiretrovirals in one pill." },
+      { "name": "Gypsum", "answer": "A", "reveal": "Soft enough to scratch with a fingernail. It's in drywall. A breather." },
+      { "name": "Abreva", "answer": "NEITHER", "reveal": "Cold-sore cream sold over the counter. No prescription needed." }
+    ]
+  },
+  {
+    "id": 23,
+    "date": "2026-12-16",
+    "needsReview": true,
+    "categoryA": { "label": "Simpsons characters", "emoji": "🍩" },
+    "categoryB": { "label": "Futurama characters", "emoji": "🚀" },
+    "shortTitle": "Simpsons vs Futurama",
+    "packages": [
+      { "name": "Ralph Wiggum", "answer": "A", "reveal": "Chief Wiggum's son. His cat's breath smells like cat food." },
+      { "name": "Zapp Brannigan", "answer": "B", "reveal": "The DOOP's most incompetent (and vain) starship captain." },
+      { "name": "Dale Gribble", "answer": "NEITHER", "reveal": "King of the Hill's conspiracy-loving exterminator." },
+      { "name": "Disco Stu", "answer": "A", "reveal": "Springfield's last disco devotee. Disco Stu doesn't advertise." },
+      { "name": "Lrrr", "answer": "B", "reveal": "Ruler of the planet Omicron Persei 8." },
+      { "name": "Glenn Quagmire", "answer": "NEITHER", "reveal": "Family Guy's airline-pilot neighbour. Giggity. A breather." },
+      { "name": "Elzar", "answer": "B", "reveal": "Futurama's four-armed celebrity chef. Bam!" }
+    ]
+  },
+  {
+    "id": 24,
+    "date": "2026-12-17",
+    "needsReview": true,
+    "categoryA": { "label": "Baseball pitches", "emoji": "⚾" },
+    "categoryB": { "label": "Yoga poses", "emoji": "🧘" },
+    "shortTitle": "Baseball Pitches vs Yoga Poses",
+    "packages": [
+      { "name": "Knuckleball", "answer": "A", "reveal": "Thrown with almost no spin, so it flutters unpredictably." },
+      { "name": "Child's Pose", "answer": "B", "reveal": "Kneel, fold forward, rest. The yoga nap." },
+      { "name": "Slap shot", "answer": "NEITHER", "reveal": "Hockey's hardest shot. Wrong stick, wrong sport." },
+      { "name": "Eephus", "answer": "A", "reveal": "A super-slow, high-arcing lob of a pitch." },
+      { "name": "Happy Baby", "answer": "B", "reveal": "Lie on your back and grab your feet. Yes, really." },
+      { "name": "Curveball", "answer": "A", "reveal": "Topspin makes it dive. Also a metaphor. A breather." },
+      { "name": "Doosra", "answer": "NEITHER", "reveal": "A cricket delivery: the off-spinner's ball that turns the other way." }
+    ]
+  },
+  {
+    "id": 25,
+    "date": "2026-12-18",
+    "needsReview": true,
+    "categoryA": { "label": "Constellations", "emoji": "✨" },
+    "categoryB": { "label": "Transformers", "emoji": "🤖" },
+    "shortTitle": "Constellations vs Transformers",
+    "packages": [
+      { "name": "Ophiuchus", "answer": "A", "reveal": "The serpent-bearer, the zodiac's forgotten 'thirteenth sign'." },
+      { "name": "Ironhide", "answer": "B", "reveal": "The Autobots' gruff, red-van security chief." },
+      { "name": "Big Dipper", "answer": "NEITHER", "reveal": "An asterism inside Ursa Major, not a constellation in its own right." },
+      { "name": "Unicron", "answer": "B", "reveal": "A planet-sized Transformer that eats worlds." },
+      { "name": "Voltron", "answer": "NEITHER", "reveal": "Robot lions that combine into one giant robot. Not a Transformer." },
+      { "name": "Starscream", "answer": "B", "reveal": "Megatron's treacherous second-in-command. A breather." },
+      { "name": "Camelopardalis", "answer": "A", "reveal": "A real constellation: the giraffe, near the north celestial pole." }
+    ]
+  },
+  {
+    "id": 26,
+    "date": "2026-12-19",
+    "needsReview": true,
+    "categoryA": { "label": "Knots", "emoji": "🪢" },
+    "categoryB": { "label": "Dance styles", "emoji": "💃" },
+    "shortTitle": "Knots vs Dance Styles",
+    "packages": [
+      { "name": "Granny knot", "answer": "A", "reveal": "The square knot's unreliable cousin." },
+      { "name": "Lindy Hop", "answer": "B", "reveal": "The swing dance that took off in late-1920s Harlem, with the Savoy Ballroom as its home." },
+      { "name": "Macramé", "answer": "NEITHER", "reveal": "A craft made entirely of knots — but not a knot itself." },
+      { "name": "Zeppelin bend", "answer": "A", "reveal": "Joins two ropes. Named after a colourful (and probably untrue) story about mooring airships." },
+      { "name": "Kizomba", "answer": "B", "reveal": "A slow, close partner dance from Angola." },
+      { "name": "Tai chi", "answer": "NEITHER", "reveal": "A Chinese martial art practised in slow motion. A breather." },
+      { "name": "Prusik", "answer": "A", "reveal": "A friction hitch climbers use to ascend a rope." }
+    ]
+  },
+  {
+    "id": 27,
+    "date": "2026-12-20",
+    "needsReview": true,
+    "categoryA": { "label": "Chemical elements", "emoji": "⚗️" },
+    "categoryB": { "label": "Fictional metals & materials", "emoji": "🛡️" },
+    "shortTitle": "Elements vs Fictional Metals",
+    "packages": [
+      { "name": "Bismuth", "answer": "A", "reveal": "A real element that grows rainbow-coloured staircase crystals." },
+      { "name": "Vibranium", "answer": "B", "reveal": "Wakanda's wonder metal — and Captain America's shield." },
+      { "name": "Pewter", "answer": "NEITHER", "reveal": "A tin-based alloy. Real, but not an element." },
+      { "name": "Ytterbium", "answer": "A", "reveal": "Named after Ytterby, a Swedish village that also gave its name to three other elements." },
+      { "name": "Beskar", "answer": "B", "reveal": "Mandalorian iron, the stuff Mando's armour is made of." },
+      { "name": "Kryptonite", "answer": "B", "reveal": "Superman's glowing green weakness. A breather." },
+      { "name": "Jadarite", "answer": "NEITHER", "reveal": "A real Serbian mineral whose formula nearly matches kryptonite's in Superman Returns." }
+    ]
+  },
+  {
+    "id": 28,
+    "date": "2026-12-21",
+    "needsReview": true,
+    "categoryA": { "label": "Moons of the Solar System", "emoji": "🌙" },
+    "categoryB": { "label": "Fonts", "emoji": "🔤" },
+    "shortTitle": "Moons vs Fonts",
+    "packages": [
+      { "name": "Phobos", "answer": "A", "reveal": "Mars's larger moon, slowly spiralling inward." },
+      { "name": "Arial", "answer": "B", "reveal": "Monotype's Helvetica lookalike, made ubiquitous by Windows." },
+      { "name": "Ceres", "answer": "NEITHER", "reveal": "The biggest thing in the asteroid belt — a dwarf planet, not a moon." },
+      { "name": "Avenir", "answer": "B", "reveal": "Adrian Frutiger's geometric sans. The name is French for 'future'." },
+      { "name": "Triton", "answer": "A", "reveal": "Neptune's largest moon, which orbits backwards." },
+      { "name": "Halley's Comet", "answer": "NEITHER", "reveal": "A comet that swings by roughly every 76 years. A breather." },
+      { "name": "Ariel", "answer": "A", "reveal": "A moon of Uranus. The font is spelled Arial, officer." }
+    ]
+  },
+  {
+    "id": 29,
+    "date": "2026-12-22",
+    "needsReview": true,
+    "categoryA": { "label": "Real countries", "emoji": "🌍" },
+    "categoryB": { "label": "Fictional countries", "emoji": "🏰" },
+    "shortTitle": "Real vs Fictional Countries",
+    "packages": [
+      { "name": "Bhutan", "answer": "A", "reveal": "The Himalayan kingdom that measures Gross National Happiness." },
+      { "name": "Genovia", "answer": "B", "reveal": "Mia Thermopolis's tiny kingdom in The Princess Diaries." },
+      { "name": "Sealand", "answer": "NEITHER", "reveal": "A self-declared micronation on an old sea fort off England. Unrecognised, but real." },
+      { "name": "Zubrowka", "answer": "B", "reveal": "The Republic of Zubrowka, home of The Grand Budapest Hotel." },
+      { "name": "Bermuda", "answer": "NEITHER", "reveal": "A British Overseas Territory, not an independent country." },
+      { "name": "Panem", "answer": "B", "reveal": "The Hunger Games nation, built on the ruins of North America. A breather." },
+      { "name": "Eswatini", "answer": "A", "reveal": "Real: the African kingdom formerly known as Swaziland, renamed in 2018." }
+    ]
+  },
+  {
+    "id": 30,
+    "date": "2026-12-23",
+    "needsReview": true,
+    "categoryA": { "label": "Dog breeds", "emoji": "🐕" },
+    "categoryB": { "label": "Cheeses", "emoji": "🧀" },
+    "shortTitle": "Dog Breeds vs Cheeses",
+    "packages": [
+      { "name": "Basenji", "answer": "A", "reveal": "The 'barkless' African dog that yodels instead." },
+      { "name": "Manchego", "answer": "B", "reveal": "Spain's sheep's-milk cheese from La Mancha." },
+      { "name": "Haflinger", "answer": "NEITHER", "reveal": "A chestnut horse breed from the Tyrol. Neither woof nor wedge." },
+      { "name": "Leonberger", "answer": "A", "reveal": "A giant, lion-maned dog from Leonberg, Germany." },
+      { "name": "Limburger", "answer": "B", "reveal": "The notoriously stinky washed-rind cheese." },
+      { "name": "Ghee", "answer": "NEITHER", "reveal": "Clarified butter. Dairy, yes; cheese, no. A breather." },
+      { "name": "Mimolette", "answer": "B", "reveal": "A cannonball-shaped orange French cheese, aged with help from cheese mites." }
+    ]
+  },
+  {
+    "id": 31,
+    "date": "2026-12-24",
+    "needsReview": true,
+    "categoryA": { "label": "Santa's reindeer", "emoji": "🦌" },
+    "categoryB": { "label": "Seven Dwarfs (Disney)", "emoji": "⛏️" },
+    "shortTitle": "Santa's Reindeer vs Seven Dwarfs",
+    "packages": [
+      { "name": "Blitzen", "answer": "A", "reveal": "From the German for lightning. Pulls the sleigh." },
+      { "name": "Bashful", "answer": "B", "reveal": "The blushing one. Disney's shyest dwarf." },
+      { "name": "Sven", "answer": "NEITHER", "reveal": "Kristoff's reindeer in Frozen. Not on Santa's team." },
+      { "name": "Vixen", "answer": "A", "reveal": "A vixen is a female fox. This one is definitely a reindeer." },
+      { "name": "Grouchy", "answer": "NEITHER", "reveal": "Grouchy Smurf. The dwarf you want is Grumpy." },
+      { "name": "Sneezy", "answer": "B", "reveal": "Bless you. A breather." },
+      { "name": "Cupid", "answer": "A", "reveal": "Yes, really: Cupid is one of Santa's original reindeer." }
+    ]
+  },
+  {
+    "id": 32,
+    "date": "2026-12-25",
+    "needsReview": true,
+    "categoryA": { "label": "Christmas carols", "emoji": "🎄" },
+    "categoryB": { "label": "Beatles songs", "emoji": "🎸" },
+    "shortTitle": "Christmas Carols vs Beatles Songs",
+    "packages": [
+      { "name": "Deck the Halls", "answer": "A", "reveal": "Fa la la la la. Welsh tune, boughs of holly." },
+      { "name": "Penny Lane", "answer": "B", "reveal": "Paul's ode to a real Liverpool street." },
+      { "name": "Wonderful Christmastime", "answer": "NEITHER", "reveal": "Paul McCartney solo, not the Beatles. A pop song, not a carol." },
+      { "name": "I Saw Three Ships", "answer": "A", "reveal": "A traditional English carol. The Beatles saw her standing there." },
+      { "name": "Golden Slumbers", "answer": "B", "reveal": "Abbey Road medley track, adapted from an old Thomas Dekker lullaby." },
+      { "name": "Here Comes the Sun", "answer": "B", "reveal": "George Harrison's sunny Abbey Road classic. A breather." },
+      { "name": "Happy Xmas (War Is Over)", "answer": "NEITHER", "reveal": "John Lennon and Yoko Ono, after the Beatles split. Not a carol either." }
+    ]
+  },
+  {
+    "id": 33,
+    "date": "2026-12-26",
+    "needsReview": true,
+    "categoryA": { "label": "Spices", "emoji": "🌶️" },
+    "categoryB": { "label": "Fonts", "emoji": "🖋️" },
+    "shortTitle": "Spices vs Fonts",
+    "packages": [
+      { "name": "Cardamom", "answer": "A", "reveal": "Aromatic seed pods from the ginger family." },
+      { "name": "American Typewriter", "answer": "B", "reveal": "A font that does exactly what it says on the tin." },
+      { "name": "MSG", "answer": "NEITHER", "reveal": "Monosodium glutamate — a flavour enhancer, not a spice." },
+      { "name": "Asafoetida", "answer": "A", "reveal": "A pungent dried resin, nicknamed 'devil's dung'. Mellows beautifully in hot oil." },
+      { "name": "Kerning", "answer": "NEITHER", "reveal": "The spacing between pairs of letters. Typography, not a typeface." },
+      { "name": "Saffron", "answer": "A", "reveal": "Crocus stigmas, picked by hand. A breather." },
+      { "name": "Akzidenz-Grotesk", "answer": "B", "reveal": "A real German sans-serif and a forerunner of Helvetica." }
+    ]
+  },
+  {
+    "id": 34,
+    "date": "2026-12-27",
+    "needsReview": true,
+    "categoryA": { "label": "Roman emperors", "emoji": "🏺" },
+    "categoryB": { "label": "Popes", "emoji": "⛪" },
+    "shortTitle": "Roman Emperors vs Popes",
+    "packages": [
+      { "name": "Caligula", "answer": "A", "reveal": "The emperor said to have planned to make his horse a consul." },
+      { "name": "Gregory the Great", "answer": "B", "reveal": "Pope Gregory I. Gregorian chant is named after him." },
+      { "name": "Cicero", "answer": "NEITHER", "reveal": "Rome's great orator — a senator and consul, never an emperor." },
+      { "name": "Pertinax", "answer": "A", "reveal": "Lasted under three months before the Praetorian Guard killed him — then auctioned off the throne." },
+      { "name": "Formosus", "answer": "B", "reveal": "The pope whose corpse was put on trial at the Cadaver Synod." },
+      { "name": "Spartacus", "answer": "NEITHER", "reveal": "A gladiator who led a slave revolt. Never wore the purple. A breather." },
+      { "name": "Zephyrinus", "answer": "B", "reveal": "An early-third-century pope. Sounds like a Caesar, doesn't he?" }
+    ]
+  },
+  {
+    "id": 35,
+    "date": "2026-12-28",
+    "needsReview": true,
+    "categoryA": { "label": "Greek gods", "emoji": "⚡" },
+    "categoryB": { "label": "Car models", "emoji": "🚙" },
+    "shortTitle": "Greek Gods vs Car Models",
+    "packages": [
+      { "name": "Dionysus", "answer": "A", "reveal": "God of wine, theatre and a very good time." },
+      { "name": "Qashqai", "answer": "B", "reveal": "Nissan's crossover, named after a nomadic people of Iran." },
+      { "name": "Bacchus", "answer": "NEITHER", "reveal": "Roman god of wine — Dionysus's Latin counterpart, not a Greek god." },
+      { "name": "Hephaestus", "answer": "A", "reveal": "Blacksmith of the gods, married to Aphrodite." },
+      { "name": "Odyssey", "answer": "B", "reveal": "Honda's minivan. Very Greek name, very suburban school run." },
+      { "name": "Fiesta", "answer": "B", "reveal": "Ford's small hatchback. A breather." },
+      { "name": "Daedalus", "answer": "NEITHER", "reveal": "The mortal inventor who built the Labyrinth — and Icarus's wings." }
+    ]
+  },
+  {
+    "id": 36,
+    "date": "2026-12-29",
+    "needsReview": true,
+    "categoryA": { "label": "Deep-sea creatures", "emoji": "🐙" },
+    "categoryB": { "label": "Doctor Who aliens", "emoji": "👽" },
+    "shortTitle": "Deep-Sea Creatures vs Doctor Who",
+    "packages": [
+      { "name": "Dumbo octopus", "answer": "A", "reveal": "Flaps ear-like fins through the deep sea." },
+      { "name": "Judoon", "answer": "B", "reveal": "Rhino-headed space police. Doctor Who's intergalactic bailiffs." },
+      { "name": "Xenomorph", "answer": "NEITHER", "reveal": "The acid-blooded killer from the Alien films. Wrong universe." },
+      { "name": "Fangtooth", "answer": "A", "reveal": "A small deep-sea fish with comically huge fangs." },
+      { "name": "Krillitanes", "answer": "B", "reveal": "Bat-like shapeshifters posing as teachers in 'School Reunion'." },
+      { "name": "Giant isopod", "answer": "A", "reveal": "A woodlouse relative that can grow as long as your forearm. A breather." },
+      { "name": "Horseshoe crab", "answer": "NEITHER", "reveal": "Mostly a shallow-water, beach-spawning creature — and closer to spiders than to crabs." }
+    ]
+  },
+  {
+    "id": 37,
+    "date": "2026-12-30",
+    "needsReview": true,
+    "categoryA": { "label": "Cricket terms", "emoji": "🏏" },
+    "categoryB": { "label": "Quidditch terms", "emoji": "🧹" },
+    "shortTitle": "Cricket vs Quidditch",
+    "packages": [
+      { "name": "Bludger", "answer": "B", "reveal": "The iron ball that tries to knock players off their brooms." },
+      { "name": "Maiden over", "answer": "A", "reveal": "An over in which the bowler concedes no runs." },
+      { "name": "Quodpot", "answer": "NEITHER", "reveal": "A different wizarding sport, popular in America. The ball explodes." },
+      { "name": "Silly mid-on", "answer": "A", "reveal": "A real fielding position, dangerously close to the batter." },
+      { "name": "Wronski Feint", "answer": "B", "reveal": "A Seeker's dive-bomb trick. Viktor Krum pulls it off at the World Cup." },
+      { "name": "Bunt", "answer": "NEITHER", "reveal": "A baseball tap. Wrong bat, wrong sport. A breather." },
+      { "name": "Blatching", "answer": "B", "reveal": "A Quidditch foul: flying with intent to collide." }
+    ]
+  },
+  {
+    "id": 38,
+    "date": "2026-12-31",
+    "needsReview": true,
+    "categoryA": { "label": "Champagne houses", "emoji": "🍾" },
+    "categoryB": { "label": "Fashion houses", "emoji": "👗" },
+    "shortTitle": "Champagne vs Fashion Houses",
+    "packages": [
+      { "name": "Veuve Clicquot", "answer": "A", "reveal": "The yellow-labelled house named for 'the widow' Barbe-Nicole Clicquot." },
+      { "name": "Givenchy", "answer": "B", "reveal": "Hubert de Givenchy dressed Audrey Hepburn in Breakfast at Tiffany's." },
+      { "name": "Freixenet", "answer": "NEITHER", "reveal": "Spanish Cava. Sparkling, yes; Champagne, no." },
+      { "name": "Lanson", "answer": "A", "reveal": "A Champagne house based in Reims." },
+      { "name": "Lanvin", "answer": "B", "reveal": "Founded by Jeanne Lanvin; one of the oldest couture houses in Paris." },
+      { "name": "Rémy Martin", "answer": "NEITHER", "reveal": "A Cognac house. Brandy, not bubbles. A breather." },
+      { "name": "Billecart-Salmon", "answer": "A", "reveal": "A family-run Champagne house in Mareuil-sur-Aÿ." }
+    ]
+  }
+]

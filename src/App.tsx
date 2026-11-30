@@ -1,6 +1,7 @@
-import { useCallback, useMemo, useState } from "react";
-import type { PlayerAnswer, Settings, Stats } from "./lib/types";
-import { resolveDateKey, selectPuzzle } from "./lib/puzzle";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import type { PlayerAnswer, Puzzle, Settings, Stats } from "./lib/types";
+import { loadPuzzle, resolveDateKey } from "./lib/puzzle";
+import { reloadPage } from "./lib/reload";
 import { loadGame, loadSettings, loadStats, saveGame, saveSettings, submitResult } from "./lib/storage";
 import { IntroScreen } from "./components/IntroScreen";
 import { SortingScreen } from "./components/SortingScreen";
@@ -12,9 +13,30 @@ import { SettingsModal } from "./components/SettingsModal";
 type Phase = "intro" | "sorting" | "results";
 type ModalName = "help" | "stats" | "settings" | null;
 
-function initialState() {
-  const today = resolveDateKey(window.location.search, import.meta.env.DEV);
-  const puzzle = selectPuzzle(today);
+const currentDateKey = () => resolveDateKey(window.location.search, import.meta.env.DEV);
+
+export default function App() {
+  const [loaded, setLoaded] = useState<{ today: string; puzzle: Puzzle } | null>(null);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    const today = currentDateKey();
+    loadPuzzle(today)
+      .then((puzzle) => setLoaded({ today, puzzle }))
+      .catch(() => setFailed(true));
+  }, []);
+
+  if (!loaded) {
+    return (
+      <div className="flex min-h-dvh items-center justify-center p-6 text-center font-stencil text-xl tracking-widest uppercase">
+        <p role="status">{failed ? "The truck broke down. Refresh to try again." : "Unloading today's shipment…"}</p>
+      </div>
+    );
+  }
+  return <Game today={loaded.today} puzzle={loaded.puzzle} />;
+}
+
+function initialState(today: string, puzzle: Puzzle) {
   const saved = loadGame(today, puzzle.id);
   let answers: PlayerAnswer[] = saved?.answers ?? [];
   let stats = loadStats();
@@ -28,12 +50,11 @@ function initialState() {
     stats = submitResult(puzzle, today, answers);
     phase = "results";
   }
-  return { today, puzzle, answers, stats, phase };
+  return { answers, stats, phase };
 }
 
-export default function App() {
-  const init = useMemo(initialState, []);
-  const { today, puzzle } = init;
+function Game({ today, puzzle }: { today: string; puzzle: Puzzle }) {
+  const init = useMemo(() => initialState(today, puzzle), [today, puzzle]);
 
   const [phase, setPhase] = useState<Phase>(init.phase);
   const [answers, setAnswers] = useState<PlayerAnswer[]>(init.answers);
@@ -71,7 +92,21 @@ export default function App() {
     [puzzle, today],
   );
 
-  const onNewDay = useCallback(() => window.location.reload(), []);
+  const onNewDay = useCallback(() => reloadPage(), []);
+
+  // Pick up the new puzzle once the Pacific-time day rolls over, unless a shift is in progress.
+  useEffect(() => {
+    if (phase === "sorting") return;
+    const check = () => {
+      if (currentDateKey() !== today) reloadPage();
+    };
+    const id = window.setInterval(check, 30_000);
+    document.addEventListener("visibilitychange", check);
+    return () => {
+      window.clearInterval(id);
+      document.removeEventListener("visibilitychange", check);
+    };
+  }, [phase, today]);
 
   const iconBtn =
     "grid h-11 w-11 place-items-center rounded-full text-xl hover:bg-ink/10 active:bg-ink/15";
